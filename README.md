@@ -4,7 +4,7 @@
 
 ## 다운로드
 
-[2026.12.05 배포 파일](https://github.com/sirecoymarsh/satsukoi-korean-patch/releases/tag/v2026.12.05)
+[2026.12.05 배포 파일](https://github.com/sirecoymarsh/satsukoi-korean-patch/releases/tag/v2026.12.05) | [Transfer.it 다운로드](https://transfer.it/t/NLeiuCplRbDb)
 
 원본 게임이 필요합니다. 게임 본체와 사용자 세이브는 포함하지 않습니다.
 

@@ -18,5 +18,11 @@
   ],
   "scope": "portable launcher/hash checks; official DLL backup/application; moved ASCII path containing spaces; Korean installation paths failed and are not supported; overlay resolution and representative native scenario load. Existing content QA reused.",
   "zip_sha256": "cba3a69807663f35d4bf4716ec37a9587b4afcc1d18b925a78e35f42f94ee791",
-  "final_archive_members_verified": 562
+  "final_archive_members_verified": 562,
+  "upload_verification": {
+    "transfer_url": "https://transfer.it/t/NLeiuCplRbDb",
+    "github_asset_digest_matches": true,
+    "transfer_download_sha256_matches": true,
+    "verified_on": "2026-12-05 Asia/Seoul"
+  }
 }
