@@ -1,0 +1,22 @@
+{
+  "status": "passed",
+  "exe_sha256": "158f99a7f9f0617393b23624bdbf99b190aa4cc8055bde9da90ff964c2032748",
+  "steam_init": "not applicable: hash-verified non-Steam DVD executable",
+  "launcher_checks": {
+    "-VerifyOnly": {
+      "returncode": 0
+    },
+    "-PrepareOnly": {
+      "returncode": 0
+    }
+  },
+  "engine_proof": [
+    "PACK|title=사츠코이 ～영원한 사랑의 노래～",
+    "PACK|first_count=133",
+    "PACK|font=Malgun Gothic",
+    "PACK|mode=Object"
+  ],
+  "scope": "portable launcher/hash checks; official DLL backup/application; moved ASCII path containing spaces; Korean installation paths failed and are not supported; overlay resolution and representative native scenario load. Existing content QA reused.",
+  "zip_sha256": "cba3a69807663f35d4bf4716ec37a9587b4afcc1d18b925a78e35f42f94ee791",
+  "final_archive_members_verified": 562
+}

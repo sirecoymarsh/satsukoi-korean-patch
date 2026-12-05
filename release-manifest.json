@@ -1,0 +1,2841 @@
+{
+  "version": "2026.12.05",
+  "date": "2026-12-05",
+  "game": "Satsukoi Windows DVD 1.10",
+  "supported_exe_sha256": "158f99a7f9f0617393b23624bdbf99b190aa4cc8055bde9da90ff964c2032748",
+  "supported_patch_sha256": "90c712ba7df28e6f1302271bfcd4e99fa9a994f9a9ad9e6c3a51e057f99b75aa",
+  "scenario_translation_model": "gemini-4-carbon-medium",
+  "reviewer_model": "Codex internal",
+  "packaging_model": "Codex internal",
+  "review_fixes": 165,
+  "official_dll_updates": [
+    {
+      "name": "satsukoi.tpm",
+      "original_sha256": "22860700737d084f6358dec7697b2ef1aaaf5a245520dae6e95cc148a1b85096",
+      "patched_sha256": "3dfcd9bd0cbc1ba107a93b1f8982b87066fc88e68c448b66246167c2efe73188"
+    },
+    {
+      "name": "satsukoi.tpm.sig",
+      "original_sha256": "13867239c4c8f884664f4ce8e9c976c347eb7770a60be8993156775f9559c861",
+      "patched_sha256": "238f1191c6137d84f0d1be2bcad4e52fdd3c4e20d2c0f04c7a1014469c593b4b"
+    },
+    {
+      "name": "k2compat.dll",
+      "original_sha256": "11c9a7b182671b93a8526f15bbfe686c65e701976ab8a394b124f60cfe316d3e",
+      "patched_sha256": "4d65b2ca8b70623aad2ecd7c95417230a48861c5569e2c62daedad65f43e0af5"
+    },
+    {
+      "name": "k2compat.dll.sig",
+      "original_sha256": "8fdca4c2da687a5fd1f14e56b57cd82329813c08bf32096da4037847dd7a6350",
+      "patched_sha256": "f708e060b973bdc56cfc7d9c69b2bb80be484e77ec294fd4d13dd4a48a243d1d"
+    }
+  ],
+  "files": [
+    {
+      "path": "satsukoi-ko/official-dll/k2compat.dll",
+      "size": 76288,
+      "sha256": "4d65b2ca8b70623aad2ecd7c95417230a48861c5569e2c62daedad65f43e0af5"
+    },
+    {
+      "path": "satsukoi-ko/official-dll/k2compat.dll.sig",
+      "size": 212,
+      "sha256": "f708e060b973bdc56cfc7d9c69b2bb80be484e77ec294fd4d13dd4a48a243d1d"
+    },
+    {
+      "path": "satsukoi-ko/official-dll/satsukoi.tpm",
+      "size": 109056,
+      "sha256": "3dfcd9bd0cbc1ba107a93b1f8982b87066fc88e68c448b66246167c2efe73188"
+    },
+    {
+      "path": "satsukoi-ko/official-dll/satsukoi.tpm.sig",
+      "size": 212,
+      "sha256": "238f1191c6137d84f0d1be2bcad4e52fdd3c4e20d2c0f04c7a1014469c593b4b"
+    },
+    {
+      "path": "satsukoi-ko/overlay/01_com_001_01.ks.scn",
+      "size": 11559,
+      "sha256": "c5c9e1a4e04ec2fc1b9e33cd690ca4d16cf8e4a034a7cb9d95dc968f0d8cb28e"
+    },
+    {
+      "path": "satsukoi-ko/overlay/01_com_002_01.ks.scn",
+      "size": 16887,
+      "sha256": "072d8ccc3be67004ba6d1a0dd99fcba3d06b0df923d49497531affdba2f9314f"
+    },
+    {
+      "path": "satsukoi-ko/overlay/01_com_003_01.ks.scn",
+      "size": 12625,
+      "sha256": "f8f813ae3d2818d2150d3d2bdddd62f5e13394a1c37bf0a3f9ec61e30a53d035"
+    },
+    {
+      "path": "satsukoi-ko/overlay/01_com_004_01.ks.scn",
+      "size": 41661,
+      "sha256": "ee30837e63b3e40ba7b1774ffbf3f91d5e9fad6abf61e726941b24850144fd5b"
+    },
+    {
+      "path": "satsukoi-ko/overlay/01_com_005_01.ks.scn",
+      "size": 28475,
+      "sha256": "2b2eb709b29641856a3a615ffd57b8706958dc4121b688d36a3008a00b019843"
+    },
+    {
+      "path": "satsukoi-ko/overlay/01_com_006_01.ks.scn",
+      "size": 25719,
+      "sha256": "dcf26c5c1d9f5d5549bedebd04a814f33986ecf42dcf2ae3873826a4246da8ff"
+    },
+    {
+      "path": "satsukoi-ko/overlay/01_com_007_01.ks.scn",
+      "size": 16752,
+      "sha256": "4131dfc1263065405335882d02545583c8fb87f8fa2fb8634775de38ee24cb22"
+    },
+    {
+      "path": "satsukoi-ko/overlay/01_com_008_01.ks.scn",
+      "size": 51625,
+      "sha256": "fdc9f3bb38f6f31dec2fad1fb8a379a75d21c8036e724c4289238138bfa221d0"
+    },
+    {
+      "path": "satsukoi-ko/overlay/01_com_009_01.ks.scn",
+      "size": 38100,
+      "sha256": "4cfcc977e3d247f833536e96f707d587c34c9e0315df40bb8fd1d283625e7bc3"
+    },
+    {
+      "path": "satsukoi-ko/overlay/01_com_010_01.ks.scn",
+      "size": 29537,
+      "sha256": "e112b58da77fa30647ba0b1b7c0c6aca0d0bfd0186a16411d8fb8c473e3a1601"
+    },
+    {
+      "path": "satsukoi-ko/overlay/01_com_011_01.ks.scn",
+      "size": 13451,
+      "sha256": "bd598f4fd1d7744439d5ea596b967a05c2a08cb5bcc3c54dfc0aecd8546fe5cb"
+    },
+    {
+      "path": "satsukoi-ko/overlay/01_com_012_01.ks.scn",
+      "size": 25926,
+      "sha256": "8705a1f75345295d7adf8c4bec296553d698777af6052f239d2a3fa8b663eb9d"
+    },
+    {
+      "path": "satsukoi-ko/overlay/01_com_013_01.ks.scn",
+      "size": 20176,
+      "sha256": "7d037ae3ee22e135ccd1f7f494e8c9f9501af78484ef3b40dd4bf57e93e94e50"
+    },
+    {
+      "path": "satsukoi-ko/overlay/01_com_013_02.ks.scn",
+      "size": 15306,
+      "sha256": "96a2ee4a93864ec639787fee88ddeac6259dfa4b73c2efea1fc167021db71726"
+    },
+    {
+      "path": "satsukoi-ko/overlay/01_com_013_03.ks.scn",
+      "size": 5422,
+      "sha256": "1bf22f2fda0a3ee4acaba43125f4ef89b4578f68b6370fab04222dd1a33006ce"
+    },
+    {
+      "path": "satsukoi-ko/overlay/02_rur_001_01.ks.scn",
+      "size": 27481,
+      "sha256": "a941864a303603ce75e0592ab3ab2e829aec4e0c744033f1779d9f1fc6f34367"
+    },
+    {
+      "path": "satsukoi-ko/overlay/02_rur_002_01.ks.scn",
+      "size": 46938,
+      "sha256": "9b6894e4abf9db309c4df3b120e7b1ea30f89dc66a9eae15d686748a3fe9207c"
+    },
+    {
+      "path": "satsukoi-ko/overlay/02_rur_003_01.ks.scn",
+      "size": 51774,
+      "sha256": "d6c7891fa220441830b8284e89427d7d77b3c418a8440ff771f6138232d7e8a1"
+    },
+    {
+      "path": "satsukoi-ko/overlay/02_rur_004_01.ks.scn",
+      "size": 21992,
+      "sha256": "24c0463df5d45096d49309271e4c5c336ae203524d0f20c08f2981164b169e17"
+    },
+    {
+      "path": "satsukoi-ko/overlay/02_rur_005_01.ks.scn",
+      "size": 65536,
+      "sha256": "2f341e9ae56ba90481f20e5e8e4e56b3f290533b292148bcb1f6794f02751c64"
+    },
+    {
+      "path": "satsukoi-ko/overlay/02_rur_006_01.ks.scn",
+      "size": 18281,
+      "sha256": "54821b458f84c5fbb67ab26415ddfcd4991c348363399e8c2e1f5f6cb86def6c"
+    },
+    {
+      "path": "satsukoi-ko/overlay/02_rur_007_01.ks.scn",
+      "size": 15274,
+      "sha256": "38f59f12634d1e07254722414feae164558a0db5f19bd07c9a486d86001bc514"
+    },
+    {
+      "path": "satsukoi-ko/overlay/02_rur_008_01.ks.scn",
+      "size": 24254,
+      "sha256": "70c9ffd9ccc481d7790c254c1ec1e2276107aeb26885b8f53d9145549511f579"
+    },
+    {
+      "path": "satsukoi-ko/overlay/02_rur_009_01.ks.scn",
+      "size": 49127,
+      "sha256": "f3432d523e09bf8d073068ed953a0e2828a6ff4508b3044e10a06c4acf7ccc27"
+    },
+    {
+      "path": "satsukoi-ko/overlay/02_rur_010_01.ks.scn",
+      "size": 14897,
+      "sha256": "01fc04aaf4753e8a081ed3e58248b4ba7626fdb6f4474adc034cde66c012ac0b"
+    },
+    {
+      "path": "satsukoi-ko/overlay/02_rur_011_01.ks.scn",
+      "size": 13817,
+      "sha256": "09c0ff12944ea18310fba933cb206e95907252a1036299d5b36955eed2d1962d"
+    },
+    {
+      "path": "satsukoi-ko/overlay/02_rur_012_01.ks.scn",
+      "size": 59317,
+      "sha256": "ad32874d2008d0d9321ef9b93cb69b968defe2adaa8060dd6e106935e94dce4a"
+    },
+    {
+      "path": "satsukoi-ko/overlay/02_rur_013_01.ks.scn",
+      "size": 3896,
+      "sha256": "542f3578993aaa7a9331b50664ef012a81b4e29558697d345829b14f5b8f63b7"
+    },
+    {
+      "path": "satsukoi-ko/overlay/03_nao_001_01.ks.scn",
+      "size": 10151,
+      "sha256": "9fd8726f588aab98395096765b7dd9f8341b376064b1228b0e0e1f9d16366587"
+    },
+    {
+      "path": "satsukoi-ko/overlay/03_nao_002_01.ks.scn",
+      "size": 56967,
+      "sha256": "aec17fa7979e81b5d5c8b846beebc0352a7124ec285df62e82374f839a96b277"
+    },
+    {
+      "path": "satsukoi-ko/overlay/03_nao_003_01.ks.scn",
+      "size": 15826,
+      "sha256": "79f0288886f9fd64e15864bfb092a5165223c6653379ee43457a1bd49d49d127"
+    },
+    {
+      "path": "satsukoi-ko/overlay/03_nao_004_01.ks.scn",
+      "size": 68173,
+      "sha256": "b45d738660f5eb66695eea6359a3302b35f1224aa701dcefbe4157e069bb5f58"
+    },
+    {
+      "path": "satsukoi-ko/overlay/03_nao_005_01.ks.scn",
+      "size": 42742,
+      "sha256": "b8ccd37b6fdca044b96841a3667a38be339e486c6d45b40f7b7a812985600ec0"
+    },
+    {
+      "path": "satsukoi-ko/overlay/03_nao_006_01.ks.scn",
+      "size": 43301,
+      "sha256": "7e79f7c1d16baf4bf89fae2778388caa731bcf852c408bd6c3bb7fa43c766ad4"
+    },
+    {
+      "path": "satsukoi-ko/overlay/03_nao_007_01.ks.scn",
+      "size": 55125,
+      "sha256": "b16a28a20583e231bf70fee7a60f5e3132999d81fad740f365dfdaa07ab527ce"
+    },
+    {
+      "path": "satsukoi-ko/overlay/03_nao_008_01.ks.scn",
+      "size": 24261,
+      "sha256": "7b83329a03b767db531c46f90715c3f87ee91423899291db4f7805891a46ed6e"
+    },
+    {
+      "path": "satsukoi-ko/overlay/03_nao_009_01.ks.scn",
+      "size": 29752,
+      "sha256": "3892255b7981b18ea2ce6b9aa3fab9e303228266918d6c843e36376f01e86ac6"
+    },
+    {
+      "path": "satsukoi-ko/overlay/03_nao_010_01.ks.scn",
+      "size": 38899,
+      "sha256": "7b4f2d5597674d48dc13d78baa2693458e8bd28126d41163be12d9754298cb16"
+    },
+    {
+      "path": "satsukoi-ko/overlay/03_nao_011_01.ks.scn",
+      "size": 5126,
+      "sha256": "53eb1cef04cabec2721f55eafadb0c3e7d8c5e006204ca3a3d6f960139689ada"
+    },
+    {
+      "path": "satsukoi-ko/overlay/04_yuu_001_01.ks.scn",
+      "size": 23682,
+      "sha256": "628f5de1c3f722e82741bf9ca4682c9faf7283efe76c6b353f17715fc5d55156"
+    },
+    {
+      "path": "satsukoi-ko/overlay/04_yuu_002_01.ks.scn",
+      "size": 41241,
+      "sha256": "a8817c92f08e410c4ca8fbb73b88d186100052ea40c8646fd5fc5c54162d37d5"
+    },
+    {
+      "path": "satsukoi-ko/overlay/04_yuu_003_01.ks.scn",
+      "size": 89352,
+      "sha256": "821cc25428f5f5e126663c038675db6fcc3242987b4bd84dd17be4b4a8ed5120"
+    },
+    {
+      "path": "satsukoi-ko/overlay/04_yuu_004_01.ks.scn",
+      "size": 26117,
+      "sha256": "7676d8b4a16f9f3387dfdd1831fc51210e72d082cab44ef4184a39eab5001e1e"
+    },
+    {
+      "path": "satsukoi-ko/overlay/04_yuu_005_01.ks.scn",
+      "size": 61040,
+      "sha256": "2de4d2d06754646418e2e6844d474dc183b3e6dc5ae46453380dbd8e3d627de7"
+    },
+    {
+      "path": "satsukoi-ko/overlay/04_yuu_006_01.ks.scn",
+      "size": 27859,
+      "sha256": "7ff775a919d01ba09e8db43c05090761010f41654733b6a410444ca25a13140d"
+    },
+    {
+      "path": "satsukoi-ko/overlay/04_yuu_007_01.ks.scn",
+      "size": 33486,
+      "sha256": "26ae529f87791136598c8845efb01c3df747203ad5262a08e3defaba3517a10d"
+    },
+    {
+      "path": "satsukoi-ko/overlay/04_yuu_008_01.ks.scn",
+      "size": 28374,
+      "sha256": "77f999eee95d6e3fef6013790c7549c1fd8aa1555a0b73aba5a1d8ff0c445453"
+    },
+    {
+      "path": "satsukoi-ko/overlay/04_yuu_009_01.ks.scn",
+      "size": 25603,
+      "sha256": "c39d2245d6ced245e388d10b33290d8ee755a43105c08a8aba47a62ca8e86efb"
+    },
+    {
+      "path": "satsukoi-ko/overlay/04_yuu_010_01.ks.scn",
+      "size": 25794,
+      "sha256": "3097e27752d09f40a23b05705b7c3edbd1c1d47f5af7f67e1c0905b5c1eb60f1"
+    },
+    {
+      "path": "satsukoi-ko/overlay/04_yuu_011_01.ks.scn",
+      "size": 14670,
+      "sha256": "639c697f7c8179d646f314e95334495261abff395aa97a3df88daaa22f8d0724"
+    },
+    {
+      "path": "satsukoi-ko/overlay/04_yuu_012_01.ks.scn",
+      "size": 31696,
+      "sha256": "2fbc0f8a9c78204a9766fbe904ec04542cf226653f7668413a8f66ac07ac587f"
+    },
+    {
+      "path": "satsukoi-ko/overlay/04_yuu_013_01.ks.scn",
+      "size": 49345,
+      "sha256": "d5589ae1e8cc48a1614a81e123f084fa1180087be8e0be68d51ee70f2169a3c4"
+    },
+    {
+      "path": "satsukoi-ko/overlay/04_yuu_014_01.ks.scn",
+      "size": 5527,
+      "sha256": "49376740f71ebd54c2c3dc643431ad659f119495f5e1262b680e2179fcb511de"
+    },
+    {
+      "path": "satsukoi-ko/overlay/aboutdialog.png",
+      "size": 42909,
+      "sha256": "8191e5358670a23a3fdf129ee52ca61bc9eb3b364f64a6056d01e5b195fd7e6d"
+    },
+    {
+      "path": "satsukoi-ko/overlay/backlog.tjs",
+      "size": 50824,
+      "sha256": "42b2dc2a29bc6ba170cb9b985ba529d149d872471898e29ed92cdb7e0c2bfe75"
+    },
+    {
+      "path": "satsukoi-ko/overlay/backlog@action%button;normal.png",
+      "size": 2327,
+      "sha256": "a2eb62caa6252252f92797176c9b41352658f9c96970ad95727a3dba7a9928a2"
+    },
+    {
+      "path": "satsukoi-ko/overlay/backlog@action%button;on.png",
+      "size": 2616,
+      "sha256": "d9b8ba4587f36e9e5292c342e681d5fcf275d1bab4b8c8fc277e7e04e5cd26c3"
+    },
+    {
+      "path": "satsukoi-ko/overlay/backlog@action%button;over.png",
+      "size": 2510,
+      "sha256": "c6ffa13c877cea91fb9328b8ff2b7e233f2b4f8868a57a5127211af483f31eb1"
+    },
+    {
+      "path": "satsukoi-ko/overlay/backlog@back%button;normal.png",
+      "size": 1479,
+      "sha256": "9cbd6f06b70c40fa0efe7177fdf8da656a367593526f2f23f88ce8bbca81957d"
+    },
+    {
+      "path": "satsukoi-ko/overlay/backlog@back%button;on.png",
+      "size": 1465,
+      "sha256": "3abbff4d0193ba4629064f42391e156c00fdc49375d94df8e36b05344b5497d8"
+    },
+    {
+      "path": "satsukoi-ko/overlay/backlog@back%button;over.png",
+      "size": 1494,
+      "sha256": "0e4c04097818d67c445d306ca1fc3059efce53461205f6a69b28379c3f86f545"
+    },
+    {
+      "path": "satsukoi-ko/overlay/backlog@jump%button;normal.png",
+      "size": 2325,
+      "sha256": "c681ef1fed663c59574d17c1fc961d70bbcd557939930b031a59fc2b06a1fd3a"
+    },
+    {
+      "path": "satsukoi-ko/overlay/backlog@jump%button;on.png",
+      "size": 2704,
+      "sha256": "e9de5d81ec42e914e0463b25c8cd1f68081107d32ce9d2bc4a02c776f10d8545"
+    },
+    {
+      "path": "satsukoi-ko/overlay/backlog@jump%button;over.png",
+      "size": 2614,
+      "sha256": "702704ea49b3ad62f62f9b05c85233402a7dc4fe88e8020cada5231b5539adb4"
+    },
+    {
+      "path": "satsukoi-ko/overlay/backlog@uframe%layer.png",
+      "size": 25878,
+      "sha256": "537fdb033b1da26f62be80cfa303f20cc406f832e0b50b55e5a3a901022888ad"
+    },
+    {
+      "path": "satsukoi-ko/overlay/bg_008_d.png",
+      "size": 2057891,
+      "sha256": "ca4ccabbe35376bd27bcfacdf923fb1d0d7aa5c1b63ea0fc5d947ed376bc614e"
+    },
+    {
+      "path": "satsukoi-ko/overlay/bg_008_e_out.png",
+      "size": 1832541,
+      "sha256": "0e1d2a2c26790721d44f83d3011c67d31c0db592ed5575064916e505f6a9a6ec"
+    },
+    {
+      "path": "satsukoi-ko/overlay/bg_008_n.png",
+      "size": 1372476,
+      "sha256": "22a4930deb7b5b38baadc8ff3fd7c0bf20439d4c881ca4e7b078b3165c47d052"
+    },
+    {
+      "path": "satsukoi-ko/overlay/bg_008_n_off.png",
+      "size": 1233142,
+      "sha256": "46cded7bf010e3516b1350e7fa922d9e8550e8e1df1167af74f7ae790cf6735b"
+    },
+    {
+      "path": "satsukoi-ko/overlay/bg_011_d.png",
+      "size": 1907313,
+      "sha256": "8f2ab2f584dc272f9df112771741d12f7abd2cb3aa728d595b170de171665164"
+    },
+    {
+      "path": "satsukoi-ko/overlay/bg_011_e_out.png",
+      "size": 1890030,
+      "sha256": "b4e81902a7bad2ccb2efe1d580ac34045b19135937dcc8daee5ca4700c5aa642"
+    },
+    {
+      "path": "satsukoi-ko/overlay/bg_011_n.png",
+      "size": 1696473,
+      "sha256": "eb2d5f4c7fd47d4aca3906de10115bb6b5fe52cfa726f7b9faefeacd9a259037"
+    },
+    {
+      "path": "satsukoi-ko/overlay/bg_011_n_off.png",
+      "size": 1499579,
+      "sha256": "cbc0b8691a0a936d1ce5b259f7a156f6cf60590c17077e7c9cc6e7b91cd65f2f"
+    },
+    {
+      "path": "satsukoi-ko/overlay/bg_012_d.png",
+      "size": 1967619,
+      "sha256": "17288fb3d494cda79b3371f1a24b15d5f2f711de92b9eaab3d344747a55548d0"
+    },
+    {
+      "path": "satsukoi-ko/overlay/bg_012_e_in.png",
+      "size": 1812299,
+      "sha256": "b222c19d86fd1e49eb8104c2a95ccc5b0ca1efeb350ca23c5d88ab3c637b7c70"
+    },
+    {
+      "path": "satsukoi-ko/overlay/bg_012_n_on.png",
+      "size": 1825955,
+      "sha256": "3f6fcf3e78ee84617be6c6f7938dc8213cef04f9cbd06d17913940f22accd6f4"
+    },
+    {
+      "path": "satsukoi-ko/overlay/blandlogo.png",
+      "size": 50760,
+      "sha256": "17bc82e6e1d5308f9530707e30b384487036dd2a272a8dc31df70855a3555957"
+    },
+    {
+      "path": "satsukoi-ko/overlay/cgmode.tjs",
+      "size": 56422,
+      "sha256": "5e3d52eaab1a39718bb08dadae66a1e0a06b240ecc027672c3e2477a947c61c4"
+    },
+    {
+      "path": "satsukoi-ko/overlay/com_cf.png",
+      "size": 28115,
+      "sha256": "3696c4a2bff4efa509d7c145acd95908aec790e9619f3a8302d7c1b03191f519"
+    },
+    {
+      "path": "satsukoi-ko/overlay/com_lf.png",
+      "size": 28111,
+      "sha256": "47468ebc5ff770fa1934173ff9a8786c9253c3f0f16f1198119002774e11bc9e"
+    },
+    {
+      "path": "satsukoi-ko/overlay/com_rf.png",
+      "size": 28107,
+      "sha256": "0ae92e415f68d0b83904b69c72a6509953d3db5ee5c3cf294c99dc9655403246"
+    },
+    {
+      "path": "satsukoi-ko/overlay/config.csv",
+      "size": 1761,
+      "sha256": "b34d6c2943b486fc18afefb1f1427da33eb13b4bbdf60f3c9a4f73b8a50932f2"
+    },
+    {
+      "path": "satsukoi-ko/overlay/config.func",
+      "size": 919,
+      "sha256": "38a177bf687273c63ef7968b6fe0e2409086ccca33da2474260ed2772ba1477a"
+    },
+    {
+      "path": "satsukoi-ko/overlay/config@allreset%button;normal.png",
+      "size": 4949,
+      "sha256": "e3d588b569177d7ee8996fa9167905984eb4db2021ac966bfda4776c219e3480"
+    },
+    {
+      "path": "satsukoi-ko/overlay/config@allreset%button;on.png",
+      "size": 4391,
+      "sha256": "06eaf043dd58d33cc3cff37e7ec4c26d2269ebd7a718c4f658c38798e3987e28"
+    },
+    {
+      "path": "satsukoi-ko/overlay/config@allreset%button;over.png",
+      "size": 2882,
+      "sha256": "18822748f54dc95009059bdf85481333645751a7afcefbf5e3784c855cc555ba"
+    },
+    {
+      "path": "satsukoi-ko/overlay/config@back%button;normal.png",
+      "size": 1529,
+      "sha256": "a22b005e66811284e2bf57eb97c6f6df6de4d8a59c76123b46291d7c69e75501"
+    },
+    {
+      "path": "satsukoi-ko/overlay/config@back%button;on.png",
+      "size": 1478,
+      "sha256": "51c754394779ee9f001779fe53b05962e1e1a6cfbdbc9c38c818447007f6e03a"
+    },
+    {
+      "path": "satsukoi-ko/overlay/config@back%button;over.png",
+      "size": 1565,
+      "sha256": "a646a900bddc8c27bf1a35ff05cffbcbbed8992234dca60eb9eed17d0e0d8b7a"
+    },
+    {
+      "path": "satsukoi-ko/overlay/config@tab__game%button;normal.png",
+      "size": 2536,
+      "sha256": "60a320e20d8e25a237427f53b2969447b17a34c6a3869fe655c7fe9b4591b581"
+    },
+    {
+      "path": "satsukoi-ko/overlay/config@tab__game%button;on.png",
+      "size": 2769,
+      "sha256": "2fb8771e3440fc7a02cf5d6686942fe719712cc6e9f8c90e328c2177b2089ecd"
+    },
+    {
+      "path": "satsukoi-ko/overlay/config@tab__game%button;over.png",
+      "size": 2556,
+      "sha256": "5737c0342af53588c801c9d5eaa779f7f952df9424665685899bbb2407146ca6"
+    },
+    {
+      "path": "satsukoi-ko/overlay/config@tab__gesture%button;normal.png",
+      "size": 2919,
+      "sha256": "54c7be6702ec13fbaca1bfe3686a465ce1a4f67888f12be6a73697f071e21bad"
+    },
+    {
+      "path": "satsukoi-ko/overlay/config@tab__gesture%button;on.png",
+      "size": 3187,
+      "sha256": "01465dcf87b98ecc2e3a07193c81e6f8dc0bc0dc56995ba84bdc13f1cdcaa8a1"
+    },
+    {
+      "path": "satsukoi-ko/overlay/config@tab__gesture%button;over.png",
+      "size": 2914,
+      "sha256": "0a821e0b291d8444aeffc706a6e02c4a3dfa48c59e40eddfda98bbeb2aacf735"
+    },
+    {
+      "path": "satsukoi-ko/overlay/config@tab__mode%button;normal.png",
+      "size": 1539,
+      "sha256": "799e609e5f3248b307984de8f4b59ebf0cf67b454da9bd16ae1715c567d39067"
+    },
+    {
+      "path": "satsukoi-ko/overlay/config@tab__mode%button;on.png",
+      "size": 1837,
+      "sha256": "b27f320da619654f66d6fafc9be0bd5220227fa3e9a9b163f1d33fbdd681fcff"
+    },
+    {
+      "path": "satsukoi-ko/overlay/config@tab__mode%button;over.png",
+      "size": 1600,
+      "sha256": "e65cd896b461a1d0626accbfdf862dd352f520f7f928ef719149c39926423300"
+    },
+    {
+      "path": "satsukoi-ko/overlay/config@tab__sound%button;normal.png",
+      "size": 2850,
+      "sha256": "6f372637bcb343e4e0e6e892769102af8bb4febd0f057bb0bdb04ad53a29cbef"
+    },
+    {
+      "path": "satsukoi-ko/overlay/config@tab__sound%button;on.png",
+      "size": 3110,
+      "sha256": "5478a7a6e31edadd7220e08b17faf0a8390a49bb0aa7ba6a096ac896098f38e1"
+    },
+    {
+      "path": "satsukoi-ko/overlay/config@tab__sound%button;over.png",
+      "size": 2897,
+      "sha256": "a6d667bf3ec55de099b3426ff7e89401d438b89c327e1c75f23fde7c842450e2"
+    },
+    {
+      "path": "satsukoi-ko/overlay/config@uframe%layer.png",
+      "size": 23870,
+      "sha256": "183c9904b43c86aef36d0d59166847bc8ee31fe0a4a0c5bb5e45d50261d5980a"
+    },
+    {
+      "path": "satsukoi-ko/overlay/config_game.csv",
+      "size": 3063,
+      "sha256": "29dbc66964b7e1864f76a9cfeb5f6ed162d7b0e9c196f247f165261b80797995"
+    },
+    {
+      "path": "satsukoi-ko/overlay/config_game@bg%base.png",
+      "size": 694784,
+      "sha256": "01f3153576d9fbea6b242f008a5e8d38ee0581ab8b4e79b0b51190d6ef75fb5e"
+    },
+    {
+      "path": "satsukoi-ko/overlay/config_game@fontborder__off%button;normal.png",
+      "size": 668,
+      "sha256": "b6107e777d8c8e294ecc6e0f3c5cf75dd5d6a8f771bf8a97d60b85693fdb92aa"
+    },
+    {
+      "path": "satsukoi-ko/overlay/config_game@fontborder__off%button;on.png",
+      "size": 867,
+      "sha256": "b718ac29db5e81f939133b69994a23235c3909738bb7ad67291536d6fdfb44f8"
+    },
+    {
+      "path": "satsukoi-ko/overlay/config_game@fontborder__off%button;over.png",
+      "size": 648,
+      "sha256": "4f7b15e28541b3d00e541d8ed7ba04d9b4c85e5f939d0c5907888330096b21e3"
+    },
+    {
+      "path": "satsukoi-ko/overlay/config_game@fontborder__on%button;normal.png",
+      "size": 641,
+      "sha256": "37a0e399deaf771532d332817b603c020e6d73d7e88d0a915fe237abb4f38a89"
+    },
+    {
+      "path": "satsukoi-ko/overlay/config_game@fontborder__on%button;on.png",
+      "size": 811,
+      "sha256": "38062816766b2492f0daff5908d4c1bcd7758b20ef8f5d913cba571434da2bed"
+    },
+    {
+      "path": "satsukoi-ko/overlay/config_game@fontborder__on%button;over.png",
+      "size": 625,
+      "sha256": "038c5268d8ca51d13131dca62c9a71d23a65837ae1458ccedc488fbc76b94c77"
+    },
+    {
+      "path": "satsukoi-ko/overlay/config_game@messkip__all%button;normal.png",
+      "size": 809,
+      "sha256": "39ee36de17b30b7f5ba1b53d15c86972713b57e16049e0076df3382012cf6688"
+    },
+    {
+      "path": "satsukoi-ko/overlay/config_game@messkip__all%button;on.png",
+      "size": 988,
+      "sha256": "96733d668cbd10fa6a15f24491800f4e0b060db0337a6b9267b125ed5e321e9e"
+    },
+    {
+      "path": "satsukoi-ko/overlay/config_game@messkip__all%button;over.png",
+      "size": 779,
+      "sha256": "3925a0122bfea30320117fb6301dfb2cb08443da6f53d70ec56919d8ea184f11"
+    },
+    {
+      "path": "satsukoi-ko/overlay/config_game@messkip__normal%button;normal.png",
+      "size": 1470,
+      "sha256": "929c1c96ebcdcdfe14d0a1b03fe93968752b2a475bc65fa804c35cb1fa53d5e9"
+    },
+    {
+      "path": "satsukoi-ko/overlay/config_game@messkip__normal%button;on.png",
+      "size": 1668,
+      "sha256": "06014079d93e275a8d4869ceb19a36d5a5f157cdd3f9acc56f9a5c5cd6997e99"
+    },
+    {
+      "path": "satsukoi-ko/overlay/config_game@messkip__normal%button;over.png",
+      "size": 1428,
+      "sha256": "f3336335b3abb88614b74f85f9dcece1e4a5730deeb4cb344959455718e0f205"
+    },
+    {
+      "path": "satsukoi-ko/overlay/config_game@mode__full%button;normal.png",
+      "size": 1625,
+      "sha256": "47167540bff8f9f7725dfc705ae8c5a607ef633381181fe8056da20aebb68455"
+    },
+    {
+      "path": "satsukoi-ko/overlay/config_game@mode__full%button;on.png",
+      "size": 1834,
+      "sha256": "f2bd10c44f255289882db143921c0ebec7b737680a070b3c1592da903d603cec"
+    },
+    {
+      "path": "satsukoi-ko/overlay/config_game@mode__full%button;over.png",
+      "size": 1611,
+      "sha256": "4ccb9bdf71ef5d31055168847ffa5d314c6b1edf29f63aa73e7e9e57a426ade1"
+    },
+    {
+      "path": "satsukoi-ko/overlay/config_game@mode__win%button;normal.png",
+      "size": 1143,
+      "sha256": "0c41e31013e41e990a31f120fe870c74788192d68d8361df58a787c976172583"
+    },
+    {
+      "path": "satsukoi-ko/overlay/config_game@mode__win%button;on.png",
+      "size": 1348,
+      "sha256": "01b3edfe3d7d0d68629bf5af53fbd40831631ea4bccac5a1c3472c0458ece961"
+    },
+    {
+      "path": "satsukoi-ko/overlay/config_game@mode__win%button;over.png",
+      "size": 1128,
+      "sha256": "33b72d72dcd4a805099ca44299bc2d9b62ac8d650f15f777c1b3aab3044ed4ee"
+    },
+    {
+      "path": "satsukoi-ko/overlay/config_game@reset%button;normal.png",
+      "size": 5028,
+      "sha256": "2a1180e717af0a49641ca747824e1c9db74fc27cd2c5bdb3c4b85cd44ed1b7f9"
+    },
+    {
+      "path": "satsukoi-ko/overlay/config_game@reset%button;on.png",
+      "size": 4410,
+      "sha256": "9c078f1a8b3b8d9c368654bdac557d85b5be921a7acfd6e1e17ad20efbb98209"
+    },
+    {
+      "path": "satsukoi-ko/overlay/config_game@reset%button;over.png",
+      "size": 2910,
+      "sha256": "c7f989be5ba376a3cacf387ce4d70226b9f656957faef5a72fb0b8056de47692"
+    },
+    {
+      "path": "satsukoi-ko/overlay/config_gesture.csv",
+      "size": 5063,
+      "sha256": "0c1d60b1954747887a1505cfdf3681950eb1947b59c9b8dac33cfcd30ea07282"
+    },
+    {
+      "path": "satsukoi-ko/overlay/config_gesture@flick%toggle;off.png",
+      "size": 2210,
+      "sha256": "dfc2a28dfe9400f2f05208946fb6f2fc3eb667e2bc26067b32a79eb8fed0e9c2"
+    },
+    {
+      "path": "satsukoi-ko/overlay/config_gesture@flick%toggle;on.png",
+      "size": 2269,
+      "sha256": "59b7569fd612e9c4110fae93f1a2da5060a15396c7915727e000dd5bc328cff7"
+    },
+    {
+      "path": "satsukoi-ko/overlay/config_gesture@flick%toggle;over__off.png",
+      "size": 2231,
+      "sha256": "ab2389d9f4a941a1ed1b7af0c0491751a15f571ffe61f32c1a27923eafbcc308"
+    },
+    {
+      "path": "satsukoi-ko/overlay/config_gesture@flick%toggle;over__on.png",
+      "size": 2283,
+      "sha256": "475ede59323c37f4d039bd9d9ef2e18b14d81dd4d705d2709a094d948673dd39"
+    },
+    {
+      "path": "satsukoi-ko/overlay/config_gesture@gesture%toggle;off.png",
+      "size": 2463,
+      "sha256": "0bfd5ac61c707e6a2b4a36a1f54ba9a4921c0f003573da8f611283134cc5ef9e"
+    },
+    {
+      "path": "satsukoi-ko/overlay/config_gesture@gesture%toggle;on.png",
+      "size": 2528,
+      "sha256": "b944fd77717a8de6c54af168aa9005e7e781ab9547eec8bdc03f4af47922747d"
+    },
+    {
+      "path": "satsukoi-ko/overlay/config_gesture@gesture%toggle;over__off.png",
+      "size": 2483,
+      "sha256": "8c4060426de89ecbf4b40c6e72ebcbef288db57b9264136d8fd669acd99cae08"
+    },
+    {
+      "path": "satsukoi-ko/overlay/config_gesture@gesture%toggle;over__on.png",
+      "size": 2547,
+      "sha256": "b9215c1ff00eaea17790c33b320b7bc2bd1c2519b75f2cd7d269a004d242ec0e"
+    },
+    {
+      "path": "satsukoi-ko/overlay/config_gesture@reset%button;normal.png",
+      "size": 5126,
+      "sha256": "11679f115bf862d4bd9a3bbc5ec402bc3fca0fb8de9a6de02cd4a2284575345f"
+    },
+    {
+      "path": "satsukoi-ko/overlay/config_gesture@reset%button;on.png",
+      "size": 4399,
+      "sha256": "e08477a6ca7da61449d7c3fb9ce88da5b97f1af39587b606cc0414ca36e6dee5"
+    },
+    {
+      "path": "satsukoi-ko/overlay/config_gesture@reset%button;over.png",
+      "size": 3025,
+      "sha256": "0e558b1aa6e565e0cb41fff1484cb7cde566b24b1da727690c57f28bfa059d6c"
+    },
+    {
+      "path": "satsukoi-ko/overlay/config_mode.csv",
+      "size": 1264,
+      "sha256": "4d206d107f029319763a6b2925ee6f66fac890f7111854b76b4eac9c5898a775"
+    },
+    {
+      "path": "satsukoi-ko/overlay/config_mode.func",
+      "size": 344,
+      "sha256": "db1d7467a7045e4e4329e626574b65f2b6c5b850d493e0a07c77912d35b5d80d"
+    },
+    {
+      "path": "satsukoi-ko/overlay/config_mode@bg%base.png",
+      "size": 656267,
+      "sha256": "fa9b8759eff317ce5458de901293203728c3c3aba47dfb06b10e6f81b87130c5"
+    },
+    {
+      "path": "satsukoi-ko/overlay/config_mode@lock%button;disabled.png",
+      "size": 3221,
+      "sha256": "81f18134c1da9a1406fadc0e4208f0c76f55407fb92ae295283aab56f7fbfcb0"
+    },
+    {
+      "path": "satsukoi-ko/overlay/config_mode@lock%button;normal.png",
+      "size": 3641,
+      "sha256": "c32f13aff8d32247ea04c604d325e24716e36a42392ee4a1e3f7327a63901411"
+    },
+    {
+      "path": "satsukoi-ko/overlay/config_mode@lock%button;on.png",
+      "size": 4102,
+      "sha256": "3952dac1c6c79118e704b130b2c09a47c5bf5c0e7af65cdfb0b908f477e7f183"
+    },
+    {
+      "path": "satsukoi-ko/overlay/config_mode@lock%button;over.png",
+      "size": 3590,
+      "sha256": "cc3143f357b012234f3e9c960fd2fa47323ff806d4e57221c65afd24b0b436e0"
+    },
+    {
+      "path": "satsukoi-ko/overlay/config_mode@reset%button;disabled.png",
+      "size": 2566,
+      "sha256": "87148e4d51e30a3b5f0b4e2791cc1d1a37c665d2ac64eb77b5d14df1ce29c5ee"
+    },
+    {
+      "path": "satsukoi-ko/overlay/config_mode@reset%button;normal.png",
+      "size": 2885,
+      "sha256": "67fc955add80d93fd158fc8fb5fcd17bcaf4f6ff9eb92fd90a4b8bdbb570fcfc"
+    },
+    {
+      "path": "satsukoi-ko/overlay/config_mode@reset%button;on.png",
+      "size": 3334,
+      "sha256": "b92a40de1936f8816eab93aa787fc005f35fd1a25f7f0832fb88c79df5b3e3bb"
+    },
+    {
+      "path": "satsukoi-ko/overlay/config_mode@reset%button;over.png",
+      "size": 2856,
+      "sha256": "c1f70f71a7d523d0815ff5d4e8091e2326b5b1eab03f1b1d171e854fd1447751"
+    },
+    {
+      "path": "satsukoi-ko/overlay/config_mode@restore%button;disabled.png",
+      "size": 3685,
+      "sha256": "0b91b1bcf98b0ea01bf1b270f0c0a9defe1dbf837e0e8fbc4ac8a039cd4d6a5d"
+    },
+    {
+      "path": "satsukoi-ko/overlay/config_mode@restore%button;normal.png",
+      "size": 4177,
+      "sha256": "a40ca9855b1e48263fea9bc3372a3325c64fc36a0f042ce9ce878277da9b9626"
+    },
+    {
+      "path": "satsukoi-ko/overlay/config_mode@restore%button;on.png",
+      "size": 4647,
+      "sha256": "4d2e89e5010a119847a1d7514af662823a36263b616d65583eba015437106f2e"
+    },
+    {
+      "path": "satsukoi-ko/overlay/config_mode@restore%button;over.png",
+      "size": 4141,
+      "sha256": "fc7d6f12e48c805ab6998ad6dc6bef50942491120c5a04e6abe3a625301b2725"
+    },
+    {
+      "path": "satsukoi-ko/overlay/config_mode@unlock%button;disabled.png",
+      "size": 3334,
+      "sha256": "e63bdb9e04470d61e760c4845839a52695b6b21b21f04f332e74cda191005c19"
+    },
+    {
+      "path": "satsukoi-ko/overlay/config_mode@unlock%button;normal.png",
+      "size": 3807,
+      "sha256": "dea97cda71c9bd94c9b04b0bf90efb11f613e4609403d362ac6dd648a79a5ca8"
+    },
+    {
+      "path": "satsukoi-ko/overlay/config_mode@unlock%button;on.png",
+      "size": 4238,
+      "sha256": "4adc3216fcfa21c99ed6d65c9b82c1805b467f880c11bb17f0657b6b1c79ac37"
+    },
+    {
+      "path": "satsukoi-ko/overlay/config_mode@unlock%button;over.png",
+      "size": 3739,
+      "sha256": "ac1ee804a6a38be0c76bbb3702dfc3f96fb329fa57b8c6c2539368967c1e3604"
+    },
+    {
+      "path": "satsukoi-ko/overlay/config_sound.csv",
+      "size": 3855,
+      "sha256": "59377d5b1f5d6f87a6b95d8c4cf67e13a47aaace2af67c6d3792627bf0b958b7"
+    },
+    {
+      "path": "satsukoi-ko/overlay/config_sound@__off%button;normal.png",
+      "size": 446,
+      "sha256": "8fac819e0c48c84e3dc0fdb26c652bd1395ab95bad95b0e7617b9e88c33a5a6e"
+    },
+    {
+      "path": "satsukoi-ko/overlay/config_sound@__off%button;on.png",
+      "size": 498,
+      "sha256": "7d07c05359faa188b2801a82b6fd9af9c8a6d0931978e0909c7df7b29e172cfe"
+    },
+    {
+      "path": "satsukoi-ko/overlay/config_sound@__off%button;over.png",
+      "size": 452,
+      "sha256": "e7c88eb2b889fa86244bb44cf3803bcc6fe671943993ec8f87daa3e3999b1388"
+    },
+    {
+      "path": "satsukoi-ko/overlay/config_sound@__on%button;normal.png",
+      "size": 454,
+      "sha256": "ad23d50481567fba2ce8f9e248f6f456688f7349a93b3cdc14ce3437a5f8bfb4"
+    },
+    {
+      "path": "satsukoi-ko/overlay/config_sound@__on%button;on.png",
+      "size": 553,
+      "sha256": "ce8b2c1b346402e58653d66650205a01211dc1f91b2a4202eca77648d82a8a79"
+    },
+    {
+      "path": "satsukoi-ko/overlay/config_sound@__on%button;over.png",
+      "size": 459,
+      "sha256": "dd6f31e051b920130e258ccb5b44f1422173100df65024a643140b93a302e1cf"
+    },
+    {
+      "path": "satsukoi-ko/overlay/config_sound@bg%base.png",
+      "size": 722386,
+      "sha256": "e7dc794bf4032ae1c9671763f850120afede2a52e58c0b483aff2dddd3e1c7cd"
+    },
+    {
+      "path": "satsukoi-ko/overlay/config_sound@reset%button;normal.png",
+      "size": 5084,
+      "sha256": "53769e2fc01b66ee0081467c1126b7edb835265025268d4c5449fad1fc6211b1"
+    },
+    {
+      "path": "satsukoi-ko/overlay/config_sound@reset%button;on.png",
+      "size": 4352,
+      "sha256": "648f8ec48bc5eb386f3471c519b937480242082cf990659528886b81fb4b02e9"
+    },
+    {
+      "path": "satsukoi-ko/overlay/config_sound@reset%button;over.png",
+      "size": 2967,
+      "sha256": "f0196db9cbc5d61fd7003c464bcf35b5080fa59cf92f85dc4fac86dc25e93219"
+    },
+    {
+      "path": "satsukoi-ko/overlay/config_sound@voicestop__off%button;normal.png",
+      "size": 693,
+      "sha256": "a07ed75be29dae4b27e29d352a8c466bce5e64bdeb4b8cdf96ed10d0f1ea1c91"
+    },
+    {
+      "path": "satsukoi-ko/overlay/config_sound@voicestop__off%button;on.png",
+      "size": 875,
+      "sha256": "d09333d26fc890ce3d44c595ba9f5d27feb1ee41f17208ea9dd16b31fd96c080"
+    },
+    {
+      "path": "satsukoi-ko/overlay/config_sound@voicestop__off%button;over.png",
+      "size": 684,
+      "sha256": "1db0e4a6e47cae9540f9e8e68d38ce826db5cdf4a35777fc8510ee2692604e3d"
+    },
+    {
+      "path": "satsukoi-ko/overlay/config_sound@voicestop__on%button;normal.png",
+      "size": 723,
+      "sha256": "425628187a4484e3bb92a4ace709806cf31529b482b25701f73fdbb1332969ac"
+    },
+    {
+      "path": "satsukoi-ko/overlay/config_sound@voicestop__on%button;on.png",
+      "size": 904,
+      "sha256": "1b6255cf7507659ce07ebe6d93c8c5d8733143943c2f72665e4d5dc9f53b4577"
+    },
+    {
+      "path": "satsukoi-ko/overlay/config_sound@voicestop__on%button;over.png",
+      "size": 710,
+      "sha256": "0bf44f9690e6ab441aadb4aa98ede4de0eb6f7dfffbea52063397b9cb629fbf4"
+    },
+    {
+      "path": "satsukoi-ko/overlay/custom.tjs",
+      "size": 153278,
+      "sha256": "e7c66432ba62c20137d3bafc3c017dd7b58b121b69155911cc09ad995befc71c"
+    },
+    {
+      "path": "satsukoi-ko/overlay/default.tjs",
+      "size": 7622,
+      "sha256": "78cf773e05180a364e834164d99c095f7879ef3393bf5985e93216235cbc49f8"
+    },
+    {
+      "path": "satsukoi-ko/overlay/dialog.csv",
+      "size": 1899,
+      "sha256": "0a1bc5b81e687f3c520d82142ed7213402107dfc8ef8191357e6a742525c004f"
+    },
+    {
+      "path": "satsukoi-ko/overlay/dialog.func",
+      "size": 979,
+      "sha256": "3df4637ac34907752b67dcd864dae88465ce48d76d2520bb0aeb2e207258a3ec"
+    },
+    {
+      "path": "satsukoi-ko/overlay/dialog@dialog__end%layer.png",
+      "size": 2250,
+      "sha256": "1dfac59910c1825fc67ecdc4cda5c56eb38f31ed4ccee667fdb85220fba8760d"
+    },
+    {
+      "path": "satsukoi-ko/overlay/dialog@dialog__gameinit%layer.png",
+      "size": 2854,
+      "sha256": "adc0b3dd963e761d78fad4fa89d74c4cf027e74a5b81bb610f94189bf441fe49"
+    },
+    {
+      "path": "satsukoi-ko/overlay/dialog@dialog__gestureinit%layer.png",
+      "size": 3122,
+      "sha256": "a72a5d91ad7789657e8a040241703cc7ac928d98e40636fcf8f724c428473395"
+    },
+    {
+      "path": "satsukoi-ko/overlay/dialog@dialog__init%layer.png",
+      "size": 2854,
+      "sha256": "58b6350894a21c71e21ac53f814febd0b8c5e415318ce6a4f382219cf3b85825"
+    },
+    {
+      "path": "satsukoi-ko/overlay/dialog@dialog__jump%layer.png",
+      "size": 2324,
+      "sha256": "279aaac714cb5feb5cecad890e4f84660edb5d9bfb1709fda5215a0846bc6da7"
+    },
+    {
+      "path": "satsukoi-ko/overlay/dialog@dialog__load%layer.png",
+      "size": 2306,
+      "sha256": "0588090c4d4463d0f7f40a4f8aa2468238e1ac4680b6f796ec42e3f42a71aa47"
+    },
+    {
+      "path": "satsukoi-ko/overlay/dialog@dialog__overwrite%layer.png",
+      "size": 2339,
+      "sha256": "6eddf728b932de952f5bac9a924394c1a8f7ef7e208218177f7191a30fd297e3"
+    },
+    {
+      "path": "satsukoi-ko/overlay/dialog@dialog__scene%layer.png",
+      "size": 3187,
+      "sha256": "47954f30dc81204ae83ccd09df106ab18747a5da63150527f1680ab2e3d82d71"
+    },
+    {
+      "path": "satsukoi-ko/overlay/dialog@dialog__soundinit%layer.png",
+      "size": 3021,
+      "sha256": "b21c6350822ba45915d96e8f28abcf6935f0d24fdeed6f53a5a3cd024a692bb4"
+    },
+    {
+      "path": "satsukoi-ko/overlay/dialog@dialog__title%layer.png",
+      "size": 2292,
+      "sha256": "e4fdea54c7b167d13a7d027f66b9a63b1c56e4f87a58669c188c820a0bb8cfea"
+    },
+    {
+      "path": "satsukoi-ko/overlay/dialog@mode_error%layer.png",
+      "size": 8683,
+      "sha256": "5b39d03fc707320fe1eb564c21f1a003ecee5b1b221fe915883805a2f4aa3504"
+    },
+    {
+      "path": "satsukoi-ko/overlay/dialog@mode_lock%layer.png",
+      "size": 9817,
+      "sha256": "1af9725b3e3ffd4215a75491b678f0d9d2e7fc5bdb06d5ba16f3e0e598d37711"
+    },
+    {
+      "path": "satsukoi-ko/overlay/dialog@mode_reset%layer.png",
+      "size": 11518,
+      "sha256": "4606e46791ea626d7fe8ff7a8c481f9df0206444f850f4ff2b6b55388b59fdb1"
+    },
+    {
+      "path": "satsukoi-ko/overlay/dialog@mode_restore%layer.png",
+      "size": 10547,
+      "sha256": "1f472c0a99e175a7f87c4a1ae9b763169447fb0a23e088018609a0dbf1ff7659"
+    },
+    {
+      "path": "satsukoi-ko/overlay/dialog@mode_unlock%layer.png",
+      "size": 9742,
+      "sha256": "bd08da326095c1ea86e677dbf5ca63df772f78c86534268393452ee164908a07"
+    },
+    {
+      "path": "satsukoi-ko/overlay/dialog@no%button;normal.png",
+      "size": 1144,
+      "sha256": "a2c553270c90ea79f01cd760314df30108ba35a528375851bd659b6a8b180b84"
+    },
+    {
+      "path": "satsukoi-ko/overlay/dialog@no%button;on.png",
+      "size": 1142,
+      "sha256": "5236e79b5600be4883ca829c15e924a9133dd528c7332e69fc158792b99b45cd"
+    },
+    {
+      "path": "satsukoi-ko/overlay/dialog@no%button;over.png",
+      "size": 1347,
+      "sha256": "7560b22fa084de679ce050c29cb71dce47b0e98d8b53c818ec21d4c4cef72634"
+    },
+    {
+      "path": "satsukoi-ko/overlay/dialog@yes%button;normal.png",
+      "size": 648,
+      "sha256": "54b86e022297ef6c2a44f8daa491cf6e908c88d0496c0f8802d33d51b1f2de1b"
+    },
+    {
+      "path": "satsukoi-ko/overlay/dialog@yes%button;on.png",
+      "size": 646,
+      "sha256": "cb6eb4f87ff34dfee016b7083cbf552cb44b45ec3093d83d96180cff6ea700dc"
+    },
+    {
+      "path": "satsukoi-ko/overlay/dialog@yes%button;over.png",
+      "size": 722,
+      "sha256": "e4ef6f6b3a67c6713ac6d4cd2884fb99456ebcf865cd5fe77a01ba8bacfc0bb1"
+    },
+    {
+      "path": "satsukoi-ko/overlay/ed_nao_hd.wmv",
+      "size": 110625231,
+      "sha256": "41990adcad95df837b6b82338781445a9369ca3d702fcb278c56158285d97c0a"
+    },
+    {
+      "path": "satsukoi-ko/overlay/ed_nao_sd.mpg",
+      "size": 194359296,
+      "sha256": "61e74e0198e8bfc5f9e31f5ca8bfb317314732a7eeba3ff7a4702c631b58eb08"
+    },
+    {
+      "path": "satsukoi-ko/overlay/ed_rur_hd.wmv",
+      "size": 117980967,
+      "sha256": "fe8cf9d724586c553e5136e42bf9b1f6305694778fa064349f535f1fb8a65f22"
+    },
+    {
+      "path": "satsukoi-ko/overlay/ed_rur_sd.mpg",
+      "size": 194359296,
+      "sha256": "580a1f29647f14bc0a02153c0956617108030104fb478147742d2f7628cd7d03"
+    },
+    {
+      "path": "satsukoi-ko/overlay/ed_yuu_hd.wmv",
+      "size": 117094351,
+      "sha256": "7d5f052f8b2c4d42b393389f1a489705ea3434d4edfa571b1d932c4b5a031778"
+    },
+    {
+      "path": "satsukoi-ko/overlay/ed_yuu_sd.mpg",
+      "size": 194359296,
+      "sha256": "777baaeb69efc78dc17c8145a44f5fcc845732d94d8a39414f4a5062391d8153"
+    },
+    {
+      "path": "satsukoi-ko/overlay/embfontloader.tjs",
+      "size": 3670,
+      "sha256": "8b40dc1b7a06aebb32092a95ca5a23c81bfa5446ebefa47bb05740fa2ddc1401"
+    },
+    {
+      "path": "satsukoi-ko/overlay/ev35_01.png",
+      "size": 1143655,
+      "sha256": "413a70c03eca3d9f438eeb0936cf2a92e5d9fecf08b1d69b217b7d13e2b0a248"
+    },
+    {
+      "path": "satsukoi-ko/overlay/ev35_02.png",
+      "size": 1143541,
+      "sha256": "68c33bfd48d4f1e2fe1e1def0155631123d62704ebffcb16ea105efdb257d24e"
+    },
+    {
+      "path": "satsukoi-ko/overlay/exchview.tjs",
+      "size": 36672,
+      "sha256": "bb543e80f587743534a07c8f287a73ead29d834c6748ebd87ce4b967de0a3c8d"
+    },
+    {
+      "path": "satsukoi-ko/overlay/exmenuintf.tjs",
+      "size": 33484,
+      "sha256": "919e2d0d74c94ca8cde27b37c52ec7d8cbbd8862177598ba56d9808c6ed71682"
+    },
+    {
+      "path": "satsukoi-ko/overlay/extra_bgm@all%toggle;normal.png",
+      "size": 1476,
+      "sha256": "c9d1f538baf7aebe26dc07750d414f643ba63d9597028ecb98ead24f322b869a"
+    },
+    {
+      "path": "satsukoi-ko/overlay/extra_bgm@all%toggle;on.png",
+      "size": 1628,
+      "sha256": "8ba6c6ae6e193602c43fb1330b77b34899aacfa9ed1be296e54a1dd869be337f"
+    },
+    {
+      "path": "satsukoi-ko/overlay/extra_bgm@all%toggle;over.png",
+      "size": 1473,
+      "sha256": "83b657579870a87d8d3e8dee6cc739f9acde219d05f7b23a2a9fac31b8eb0b39"
+    },
+    {
+      "path": "satsukoi-ko/overlay/extra_bgm@allitems%cref;normal.png",
+      "size": 44571,
+      "sha256": "c0c7b6fabf3878b53d63dde4aebbeb4a2cbe3bad154d5acb2ce9fecc29f88891"
+    },
+    {
+      "path": "satsukoi-ko/overlay/extra_bgm@allitems%cref;on.png",
+      "size": 43672,
+      "sha256": "d7d446490b5cbaa214cf8e04956fb1001e641d1a9bd044191b598100d426c4c9"
+    },
+    {
+      "path": "satsukoi-ko/overlay/extra_bgm@allitems%cref;over.png",
+      "size": 44839,
+      "sha256": "28a35e8c35f21a5d6aef7bb9c6eaf44c52dd80c917ed351c41a659c26ef62325"
+    },
+    {
+      "path": "satsukoi-ko/overlay/extra_bgm@allitems%cref;unknown.png",
+      "size": 11487,
+      "sha256": "0eaa2381c5d77815a261ffe6f5ae81e62486849fd69b76f3e324bb3cf3e58e7e"
+    },
+    {
+      "path": "satsukoi-ko/overlay/extra_bgm@back%button;normal.png",
+      "size": 1479,
+      "sha256": "9cbd6f06b70c40fa0efe7177fdf8da656a367593526f2f23f88ce8bbca81957d"
+    },
+    {
+      "path": "satsukoi-ko/overlay/extra_bgm@back%button;on.png",
+      "size": 1465,
+      "sha256": "3abbff4d0193ba4629064f42391e156c00fdc49375d94df8e36b05344b5497d8"
+    },
+    {
+      "path": "satsukoi-ko/overlay/extra_bgm@back%button;over.png",
+      "size": 1494,
+      "sha256": "0e4c04097818d67c445d306ca1fc3059efce53461205f6a69b28379c3f86f545"
+    },
+    {
+      "path": "satsukoi-ko/overlay/extra_bgm@play%toggle;normal.png",
+      "size": 1092,
+      "sha256": "bf2716cd5d3ed2908420fbdc0f0bb73c66c4de49c8bcc885c51b403aa1e7543c"
+    },
+    {
+      "path": "satsukoi-ko/overlay/extra_bgm@play%toggle;on.png",
+      "size": 1109,
+      "sha256": "1b7b81e37d0de54939fff0495eadac19aeb24796d380113dba8fb92bdefa4ac4"
+    },
+    {
+      "path": "satsukoi-ko/overlay/extra_bgm@play%toggle;over.png",
+      "size": 1097,
+      "sha256": "85abd890610fb675884be86fe7187b789f3ddecd40f210d0adcfdf25b1b9373e"
+    },
+    {
+      "path": "satsukoi-ko/overlay/extra_bgm@rep%toggle;normal.png",
+      "size": 1195,
+      "sha256": "224def882713d3db76669fc5def8e497f145a933ead8d704bc856a935d5bf5d2"
+    },
+    {
+      "path": "satsukoi-ko/overlay/extra_bgm@rep%toggle;on.png",
+      "size": 1322,
+      "sha256": "c8401d595670fcb27d7230f4be05b1d391cec7662b5071207b52fe992c8bb70c"
+    },
+    {
+      "path": "satsukoi-ko/overlay/extra_bgm@rep%toggle;over.png",
+      "size": 1254,
+      "sha256": "40fe7eb8f21911768ef678fa56369b12394b82a11c4fc95fd0b82d59d7d86b68"
+    },
+    {
+      "path": "satsukoi-ko/overlay/extra_bgm@stop%toggle;normal.png",
+      "size": 1034,
+      "sha256": "b1323a2c07201ce5fbef0edfdb7da88585185b29ca48038f2b5a742fb6e53acb"
+    },
+    {
+      "path": "satsukoi-ko/overlay/extra_bgm@stop%toggle;on.png",
+      "size": 980,
+      "sha256": "bf8657ab0d42bf2cfbca5254f18c24788cce346586bec6ffc6b60a4fbd5d8375"
+    },
+    {
+      "path": "satsukoi-ko/overlay/extra_bgm@stop%toggle;over.png",
+      "size": 1029,
+      "sha256": "96c98d94ed792d11a0d39e9466bd4ed2a3958b9ab904f9c2062806f13b50e2c6"
+    },
+    {
+      "path": "satsukoi-ko/overlay/extra_bgm@uframe%layer.png",
+      "size": 27661,
+      "sha256": "4f03c2ccc2896ba1fd5565d19b2e87f229457e3ece261f7c509d0024a0aaf21c"
+    },
+    {
+      "path": "satsukoi-ko/overlay/extra_cg@back%button;normal.png",
+      "size": 1479,
+      "sha256": "9cbd6f06b70c40fa0efe7177fdf8da656a367593526f2f23f88ce8bbca81957d"
+    },
+    {
+      "path": "satsukoi-ko/overlay/extra_cg@back%button;on.png",
+      "size": 1465,
+      "sha256": "3abbff4d0193ba4629064f42391e156c00fdc49375d94df8e36b05344b5497d8"
+    },
+    {
+      "path": "satsukoi-ko/overlay/extra_cg@back%button;over.png",
+      "size": 1494,
+      "sha256": "0e4c04097818d67c445d306ca1fc3059efce53461205f6a69b28379c3f86f545"
+    },
+    {
+      "path": "satsukoi-ko/overlay/extra_cg@bg%base.png",
+      "size": 611037,
+      "sha256": "363298f6ba34149d5ea11027cabc210594ca278148e64680bbb2be9753e51aeb"
+    },
+    {
+      "path": "satsukoi-ko/overlay/extra_cg@item0%button;normal.png",
+      "size": 3631,
+      "sha256": "2eae93d1af8ee4e18d720c1a11c15781d9630cb185f218d5a1f9aa603498cba8"
+    },
+    {
+      "path": "satsukoi-ko/overlay/extra_cg@page01%radio;normal;p.png",
+      "size": 1289,
+      "sha256": "90f395d6c9f725c2d8478c12f696a6e7b55ed43030325de005059af1dd288469"
+    },
+    {
+      "path": "satsukoi-ko/overlay/extra_cg@page01%radio;on.png",
+      "size": 976,
+      "sha256": "e295e320d744db1bec6901fbe7869b88a8bf96886994a69a903f17db65764f5e"
+    },
+    {
+      "path": "satsukoi-ko/overlay/extra_cg@page01%radio;over.png",
+      "size": 1247,
+      "sha256": "9d5b95ecca8d3762eecc69463993e8e8268781f1466a44eab6c80b46dc4c5ff5"
+    },
+    {
+      "path": "satsukoi-ko/overlay/extra_cg@page02%radio;normal;p.png",
+      "size": 1473,
+      "sha256": "6820e68eda9a79b687e2e732696284c4da10c7485bfd6e19d18bfcbc8a6771ff"
+    },
+    {
+      "path": "satsukoi-ko/overlay/extra_cg@page02%radio;on.png",
+      "size": 1080,
+      "sha256": "205701e013247ce97e37a8592e73642c5b2fe776eac36cce6c393ea9badbbf15"
+    },
+    {
+      "path": "satsukoi-ko/overlay/extra_cg@page02%radio;over.png",
+      "size": 1430,
+      "sha256": "f1b10174e2cce49ec048a51e19e380c5d4e63b4df70dc388dadeac5de4019c5e"
+    },
+    {
+      "path": "satsukoi-ko/overlay/extra_cg@page03%radio;normal;p.png",
+      "size": 1510,
+      "sha256": "96c0370546cf92572a5ffb997402a93dcc3e28446c01d13c1d4806f5badac988"
+    },
+    {
+      "path": "satsukoi-ko/overlay/extra_cg@page03%radio;on.png",
+      "size": 1072,
+      "sha256": "6068b7c4caba6f4fa8d3ee9ea205426623ba9544d0594429b7eff6c35d6f5a76"
+    },
+    {
+      "path": "satsukoi-ko/overlay/extra_cg@page03%radio;over.png",
+      "size": 1450,
+      "sha256": "5d3deb6b1a146f92ffcf3f69b0110b09ec5f63cf3a3a2f29ce174f2c3844365c"
+    },
+    {
+      "path": "satsukoi-ko/overlay/extra_cg@page04%radio;normal;p.png",
+      "size": 1407,
+      "sha256": "f392166d26cece0df433dea782273b47b9f9cf45bd008b3f1f18e7ed42c0e530"
+    },
+    {
+      "path": "satsukoi-ko/overlay/extra_cg@page04%radio;on.png",
+      "size": 1047,
+      "sha256": "94bb5f04c3e01e7c91964f28eb17ce3088d094a468e8b39a10a37e0c5c793e48"
+    },
+    {
+      "path": "satsukoi-ko/overlay/extra_cg@page04%radio;over.png",
+      "size": 1368,
+      "sha256": "2ccc987feb1832385d232574e17024161b0708a9af253585c45dfe9ab784ff70"
+    },
+    {
+      "path": "satsukoi-ko/overlay/extra_cg@uframe%layer.png",
+      "size": 27483,
+      "sha256": "0bc442c253e4c9675029bb81d077e640c6fcfec9c30b0078a1f48041615a6f3b"
+    },
+    {
+      "path": "satsukoi-ko/overlay/extra_character@allprops%cref;normal.png",
+      "size": 19622,
+      "sha256": "89ef9d5a1caa0579f200b7d0be6a95b7030f90492367ab793dbde89ae51ec52b"
+    },
+    {
+      "path": "satsukoi-ko/overlay/extra_character@allprops%cref;on.png",
+      "size": 13955,
+      "sha256": "e32cfc96e51335c5160257657dc3475c141c8c7ba9d6da16aa10e78bf81f41be"
+    },
+    {
+      "path": "satsukoi-ko/overlay/extra_character@allprops%cref;over.png",
+      "size": 19215,
+      "sha256": "5b42eb26de3b0b1604d9c97c3802d0268af1b9ca45036814e9a982609dd6b542"
+    },
+    {
+      "path": "satsukoi-ko/overlay/extra_character@back%button;normal.png",
+      "size": 1479,
+      "sha256": "9cbd6f06b70c40fa0efe7177fdf8da656a367593526f2f23f88ce8bbca81957d"
+    },
+    {
+      "path": "satsukoi-ko/overlay/extra_character@back%button;on.png",
+      "size": 1465,
+      "sha256": "3abbff4d0193ba4629064f42391e156c00fdc49375d94df8e36b05344b5497d8"
+    },
+    {
+      "path": "satsukoi-ko/overlay/extra_character@back%button;over.png",
+      "size": 1494,
+      "sha256": "0e4c04097818d67c445d306ca1fc3059efce53461205f6a69b28379c3f86f545"
+    },
+    {
+      "path": "satsukoi-ko/overlay/extra_character@base%base.png",
+      "size": 9478,
+      "sha256": "809494988f9a0e91d0bfdae0f5fb70c4f3ac56975eeb46b599f3f22a2ca13f85"
+    },
+    {
+      "path": "satsukoi-ko/overlay/extra_character@ful%button;normal.png",
+      "size": 719,
+      "sha256": "4de26f3151fad04af04fb658db850526a647865cd5d583a8606f2f65c8aaa773"
+    },
+    {
+      "path": "satsukoi-ko/overlay/extra_character@ful%button;on.png",
+      "size": 674,
+      "sha256": "84ee087d3efde00346d6adcacbeccaa182147ab6eeb4f6dd74f2eb3f767e3ca5"
+    },
+    {
+      "path": "satsukoi-ko/overlay/extra_character@ful%button;over.png",
+      "size": 688,
+      "sha256": "e1dcf9aab932290f83cb278093fa84c7f4537770e2457be641f11e8de047ba1a"
+    },
+    {
+      "path": "satsukoi-ko/overlay/extra_character@uframe%layer.png",
+      "size": 28101,
+      "sha256": "d3880140ef97256261c5a1b9b5dd45c8f90975c1e5239ce9c49fb8a8cf81f07a"
+    },
+    {
+      "path": "satsukoi-ko/overlay/extra_movie@back%button;normal.png",
+      "size": 1479,
+      "sha256": "9cbd6f06b70c40fa0efe7177fdf8da656a367593526f2f23f88ce8bbca81957d"
+    },
+    {
+      "path": "satsukoi-ko/overlay/extra_movie@back%button;on.png",
+      "size": 1465,
+      "sha256": "3abbff4d0193ba4629064f42391e156c00fdc49375d94df8e36b05344b5497d8"
+    },
+    {
+      "path": "satsukoi-ko/overlay/extra_movie@back%button;over.png",
+      "size": 1494,
+      "sha256": "0e4c04097818d67c445d306ca1fc3059efce53461205f6a69b28379c3f86f545"
+    },
+    {
+      "path": "satsukoi-ko/overlay/extra_movie@caption%layer;0.png",
+      "size": 1301,
+      "sha256": "f4a74a24be2e10a840a04a77e516ab0f279b6b6159f2a31c79ea418e6bd11b6c"
+    },
+    {
+      "path": "satsukoi-ko/overlay/extra_movie@caption%layer;1.png",
+      "size": 1469,
+      "sha256": "83ee3998d7dae552179c0573d8e8dbbf465af4fff0d4bc8eaaaaabf61ebee03b"
+    },
+    {
+      "path": "satsukoi-ko/overlay/extra_movie@caption%layer;2.png",
+      "size": 1712,
+      "sha256": "1e618124e8007eb6b95536d042c5307e6cd4b3269fd749797717ab2f9625bcc2"
+    },
+    {
+      "path": "satsukoi-ko/overlay/extra_movie@caption%layer;3.png",
+      "size": 1664,
+      "sha256": "dec57f9646ae8d82ec697df6c69208da7203cc3ee7d9b002e87ff0a598844e54"
+    },
+    {
+      "path": "satsukoi-ko/overlay/extra_movie@item0%button;normal.png",
+      "size": 5527,
+      "sha256": "3eb0b26e7ff9e7365bccbdce9f1399e2faa4845bc327feab93054cd4b7fdd26c"
+    },
+    {
+      "path": "satsukoi-ko/overlay/extra_movie@item0%button;open.png",
+      "size": 1323,
+      "sha256": "563b7e7c82f9fc46eb56dcd058b5bc597f6212df01c48e3ff171ae7728a1c3fc"
+    },
+    {
+      "path": "satsukoi-ko/overlay/extra_movie@uframe%layer.png",
+      "size": 27899,
+      "sha256": "880863bd53e4dfd9ab252fc4d0f2d5c261184a3f115e2c6d38ba215accc449c7"
+    },
+    {
+      "path": "satsukoi-ko/overlay/extra_scene@back%button;normal.png",
+      "size": 1479,
+      "sha256": "9cbd6f06b70c40fa0efe7177fdf8da656a367593526f2f23f88ce8bbca81957d"
+    },
+    {
+      "path": "satsukoi-ko/overlay/extra_scene@back%button;on.png",
+      "size": 1465,
+      "sha256": "3abbff4d0193ba4629064f42391e156c00fdc49375d94df8e36b05344b5497d8"
+    },
+    {
+      "path": "satsukoi-ko/overlay/extra_scene@back%button;over.png",
+      "size": 1494,
+      "sha256": "0e4c04097818d67c445d306ca1fc3059efce53461205f6a69b28379c3f86f545"
+    },
+    {
+      "path": "satsukoi-ko/overlay/extra_scene@bg%base.png",
+      "size": 610784,
+      "sha256": "5ab8732e81188d29459af754f58e9ac04227e76d437e2dc276f523f436697ed4"
+    },
+    {
+      "path": "satsukoi-ko/overlay/extra_scene@item0%button;normal.png",
+      "size": 5542,
+      "sha256": "09177a21966ab63439c768eb4ed075329e2412876a02973a5247b1a1eb94cec6"
+    },
+    {
+      "path": "satsukoi-ko/overlay/extra_scene@page01%radio;normal;p.png",
+      "size": 1289,
+      "sha256": "90f395d6c9f725c2d8478c12f696a6e7b55ed43030325de005059af1dd288469"
+    },
+    {
+      "path": "satsukoi-ko/overlay/extra_scene@page01%radio;on.png",
+      "size": 976,
+      "sha256": "e295e320d744db1bec6901fbe7869b88a8bf96886994a69a903f17db65764f5e"
+    },
+    {
+      "path": "satsukoi-ko/overlay/extra_scene@page01%radio;over.png",
+      "size": 1247,
+      "sha256": "9d5b95ecca8d3762eecc69463993e8e8268781f1466a44eab6c80b46dc4c5ff5"
+    },
+    {
+      "path": "satsukoi-ko/overlay/extra_scene@page02%radio;normal;p.png",
+      "size": 1473,
+      "sha256": "6820e68eda9a79b687e2e732696284c4da10c7485bfd6e19d18bfcbc8a6771ff"
+    },
+    {
+      "path": "satsukoi-ko/overlay/extra_scene@page02%radio;on.png",
+      "size": 1080,
+      "sha256": "205701e013247ce97e37a8592e73642c5b2fe776eac36cce6c393ea9badbbf15"
+    },
+    {
+      "path": "satsukoi-ko/overlay/extra_scene@page02%radio;over.png",
+      "size": 1430,
+      "sha256": "f1b10174e2cce49ec048a51e19e380c5d4e63b4df70dc388dadeac5de4019c5e"
+    },
+    {
+      "path": "satsukoi-ko/overlay/extra_scene@page03%radio;normal;p.png",
+      "size": 1510,
+      "sha256": "96c0370546cf92572a5ffb997402a93dcc3e28446c01d13c1d4806f5badac988"
+    },
+    {
+      "path": "satsukoi-ko/overlay/extra_scene@page03%radio;on.png",
+      "size": 1072,
+      "sha256": "6068b7c4caba6f4fa8d3ee9ea205426623ba9544d0594429b7eff6c35d6f5a76"
+    },
+    {
+      "path": "satsukoi-ko/overlay/extra_scene@page03%radio;over.png",
+      "size": 1450,
+      "sha256": "5d3deb6b1a146f92ffcf3f69b0110b09ec5f63cf3a3a2f29ce174f2c3844365c"
+    },
+    {
+      "path": "satsukoi-ko/overlay/extra_scene@uframe%layer.png",
+      "size": 27716,
+      "sha256": "42e03c54aa3443bcb726cfc7821ead1cef71947e343563e620106a21cfcb9288"
+    },
+    {
+      "path": "satsukoi-ko/overlay/eyecatch.png",
+      "size": 566041,
+      "sha256": "0aafaa652067d7639ebee521929a62af17c52f3bf6cca41053375cc001110a70"
+    },
+    {
+      "path": "satsukoi-ko/overlay/gameover.png",
+      "size": 776397,
+      "sha256": "0a7a2eae155eaf8ddc8449eacebe7c68af496907f2d7ebf3314f81bc946ed04e"
+    },
+    {
+      "path": "satsukoi-ko/overlay/gfpopup@item%layer;bt__exit.png",
+      "size": 4723,
+      "sha256": "e429e23948d14c04cb20f32ab00e6fd087bcbe4a812d93dfc0c860ec1b65c2d8"
+    },
+    {
+      "path": "satsukoi-ko/overlay/gfpopup@item%layer;bt__no.png",
+      "size": 5352,
+      "sha256": "11b9f5e08e3cfe58d1ed8a1e4731adcd9bfdf2b833a87c3e034bff59b2f27e6e"
+    },
+    {
+      "path": "satsukoi-ko/overlay/gfpopup@item%layer;bt__yes.png",
+      "size": 4938,
+      "sha256": "ee7c89511799d8b7d4648f6efa3d8052eff8124dbbffab758c21e998219fb31c"
+    },
+    {
+      "path": "satsukoi-ko/overlay/help_aspect.png",
+      "size": 9756,
+      "sha256": "f14fccfdd01895d9bd3aa5607f11348b9898ea9c00b4d0f262ea54d9dd0f60e7"
+    },
+    {
+      "path": "satsukoi-ko/overlay/help_env.png",
+      "size": 11483,
+      "sha256": "070e28881a18d9be02562a55bbc4c47f2b8f34960546ca6753dfe13f375c72fa"
+    },
+    {
+      "path": "satsukoi-ko/overlay/help_fszoom.png",
+      "size": 10452,
+      "sha256": "a81d411da2776df04208e9e0f466f1714908246dcd66d5b5482334bc68a0b0f1"
+    },
+    {
+      "path": "satsukoi-ko/overlay/icon_auto.png",
+      "size": 19037,
+      "sha256": "e17f481cf11938382ae7a118f193b76c875dad14abd7cf0d7ee62c6d5fb9e40b"
+    },
+    {
+      "path": "satsukoi-ko/overlay/icon_skip.png",
+      "size": 11430,
+      "sha256": "fa639b60d644700665482b38edc0910650216033ce39678ab8c5e7aca83aeeae"
+    },
+    {
+      "path": "satsukoi-ko/overlay/img_txt_01.png",
+      "size": 33731,
+      "sha256": "1b03ca5dfb59b441132dd8947c8f3fcea9f02cae4dba1a2f79c599718d9da3e3"
+    },
+    {
+      "path": "satsukoi-ko/overlay/img_txt_02.png",
+      "size": 36650,
+      "sha256": "6964b321b757863e3685c9726213932e03d73623601e39f4dbc9bdafa79ce98b"
+    },
+    {
+      "path": "satsukoi-ko/overlay/img_txt_03.png",
+      "size": 37269,
+      "sha256": "c3ee3c7afc657ca5687b70e375420ccf64883cc16f65ecc562c5a49d83b3a4f5"
+    },
+    {
+      "path": "satsukoi-ko/overlay/initialize.tjs",
+      "size": 29978,
+      "sha256": "12f560c3c1f945aad768aa1f130fb628978a87bcfeed38bbeb5522e69d32cfed"
+    },
+    {
+      "path": "satsukoi-ko/overlay/load@back%button;normal.png",
+      "size": 1479,
+      "sha256": "9cbd6f06b70c40fa0efe7177fdf8da656a367593526f2f23f88ce8bbca81957d"
+    },
+    {
+      "path": "satsukoi-ko/overlay/load@back%button;on.png",
+      "size": 1465,
+      "sha256": "3abbff4d0193ba4629064f42391e156c00fdc49375d94df8e36b05344b5497d8"
+    },
+    {
+      "path": "satsukoi-ko/overlay/load@back%button;over.png",
+      "size": 1494,
+      "sha256": "0e4c04097818d67c445d306ca1fc3059efce53461205f6a69b28379c3f86f545"
+    },
+    {
+      "path": "satsukoi-ko/overlay/load@bg%base.png",
+      "size": 612561,
+      "sha256": "6d4d224a3d28750ee586a71158453d2e7717776b81b156e12609e8f9a2004bb1"
+    },
+    {
+      "path": "satsukoi-ko/overlay/load@data0%button;normal.png",
+      "size": 4879,
+      "sha256": "11ca560843503538caa147d1a4ac6b990c57d5c3dd40999e92c88c611407e408"
+    },
+    {
+      "path": "satsukoi-ko/overlay/load@data__q%button;normal.png",
+      "size": 57907,
+      "sha256": "eacb670429d08d39db3d99681837c46f12ce08ad9a707397f7f3188fffbd1957"
+    },
+    {
+      "path": "satsukoi-ko/overlay/load@page01%radio;normal;p.png",
+      "size": 1286,
+      "sha256": "c185f2f3f2a8368a5760eb431b6a1bb89cf451705e932e961f4bbe74d539d275"
+    },
+    {
+      "path": "satsukoi-ko/overlay/load@page01%radio;on.png",
+      "size": 976,
+      "sha256": "e295e320d744db1bec6901fbe7869b88a8bf96886994a69a903f17db65764f5e"
+    },
+    {
+      "path": "satsukoi-ko/overlay/load@page01%radio;over.png",
+      "size": 1241,
+      "sha256": "8b0be375045369382f741e5067fdb5e03b9afaa78e05c1f70b8a1187781c26b1"
+    },
+    {
+      "path": "satsukoi-ko/overlay/load@page02%radio;normal;p.png",
+      "size": 1468,
+      "sha256": "26ebb04561226b36b815763e68dc2049ac00f42a47260eb14b579a0bc3ef4042"
+    },
+    {
+      "path": "satsukoi-ko/overlay/load@page02%radio;on.png",
+      "size": 1080,
+      "sha256": "205701e013247ce97e37a8592e73642c5b2fe776eac36cce6c393ea9badbbf15"
+    },
+    {
+      "path": "satsukoi-ko/overlay/load@page02%radio;over.png",
+      "size": 1414,
+      "sha256": "9ff5db09d5768a7575c3f4cd8cc70d59a19780e1b37211e7631e26ea5c0bafbb"
+    },
+    {
+      "path": "satsukoi-ko/overlay/load@page03%radio;normal;p.png",
+      "size": 1508,
+      "sha256": "e348571999a598a8a8a3f19e219ba1270d253d615e83ea654f6f3e37e072effc"
+    },
+    {
+      "path": "satsukoi-ko/overlay/load@page03%radio;on.png",
+      "size": 1072,
+      "sha256": "6068b7c4caba6f4fa8d3ee9ea205426623ba9544d0594429b7eff6c35d6f5a76"
+    },
+    {
+      "path": "satsukoi-ko/overlay/load@page03%radio;over.png",
+      "size": 1442,
+      "sha256": "976793304c3269cfbb54359a56fee498370fbf6b34fa4aadcfe513dd5cb60c08"
+    },
+    {
+      "path": "satsukoi-ko/overlay/load@page04%radio;normal;p.png",
+      "size": 1401,
+      "sha256": "bc7418112dba7715c67d7f7c1241a83f5bb2b9edf1d6d67be4971738da77d91c"
+    },
+    {
+      "path": "satsukoi-ko/overlay/load@page04%radio;on.png",
+      "size": 1047,
+      "sha256": "94bb5f04c3e01e7c91964f28eb17ce3088d094a468e8b39a10a37e0c5c793e48"
+    },
+    {
+      "path": "satsukoi-ko/overlay/load@page04%radio;over.png",
+      "size": 1357,
+      "sha256": "1765a817d37861f062c5f51e191c24c30d8ee8cac6a7127dfef4892cde687f5f"
+    },
+    {
+      "path": "satsukoi-ko/overlay/load@page05%radio;normal;p.png",
+      "size": 1491,
+      "sha256": "36979ccb0ea2f25ea2e436b93e5650bbfb90c5b553124f24953e8f28d9fa6d4d"
+    },
+    {
+      "path": "satsukoi-ko/overlay/load@page05%radio;on.png",
+      "size": 1075,
+      "sha256": "216defd6ef92a2a8a0364df3f95305fda6fed27d7aa137772d52dd1490885498"
+    },
+    {
+      "path": "satsukoi-ko/overlay/load@page05%radio;over.png",
+      "size": 1440,
+      "sha256": "4caa2dc5d451d2e184f1959d14862d5c6b35d1f13b927b2e19d5647f255fed2b"
+    },
+    {
+      "path": "satsukoi-ko/overlay/load@page06%radio;normal;p.png",
+      "size": 1514,
+      "sha256": "3365f0bbc7a439d345de489166df7cf4bcd7c53247c571f948d9d7d6a6a270c8"
+    },
+    {
+      "path": "satsukoi-ko/overlay/load@page06%radio;on.png",
+      "size": 1110,
+      "sha256": "71321fd72f51970048258e870ef18607f1a3ac0cc696c454b88969d0f56dcc72"
+    },
+    {
+      "path": "satsukoi-ko/overlay/load@page06%radio;over.png",
+      "size": 1459,
+      "sha256": "da2564b82583a375f7d3ee5beef453998a1c3f8959848dd388e8f58759cc381c"
+    },
+    {
+      "path": "satsukoi-ko/overlay/load@page07%radio;normal;p.png",
+      "size": 1445,
+      "sha256": "c49a339aa3272b58c89ad7f268ec19ef28486698fa4977d1b4333bea70d3b735"
+    },
+    {
+      "path": "satsukoi-ko/overlay/load@page07%radio;on.png",
+      "size": 1047,
+      "sha256": "1d2224b9e4fff37708f82279aa8fbc5d1cd1cd06f256db2fea2910ffa41aa7ce"
+    },
+    {
+      "path": "satsukoi-ko/overlay/load@page07%radio;over.png",
+      "size": 1387,
+      "sha256": "06a6458f4813903857af0013b3d7cdb14d1077d1f6c54a5a523fbf548e8ecd58"
+    },
+    {
+      "path": "satsukoi-ko/overlay/load@page08%radio;normal;p.png",
+      "size": 1512,
+      "sha256": "907e047d645daac7ab8a1694379151414e124f11a8ef6fd576bb9d4517338221"
+    },
+    {
+      "path": "satsukoi-ko/overlay/load@page08%radio;on.png",
+      "size": 1114,
+      "sha256": "9aa53c02a0a4a72ea9f2dacc65e8c4a77a618ed8166ac791c1eb97284a7a4acd"
+    },
+    {
+      "path": "satsukoi-ko/overlay/load@page08%radio;over.png",
+      "size": 1464,
+      "sha256": "5a79f9e41db837c4f34a86442cf3a4f09887781d7bc22c91c59b01017bf875a4"
+    },
+    {
+      "path": "satsukoi-ko/overlay/load@page09%radio;normal;p.png",
+      "size": 1531,
+      "sha256": "b5c6e6fdad95985ebc00aff80c811967e9ef6622038a4b4f49ff1cc54a608d67"
+    },
+    {
+      "path": "satsukoi-ko/overlay/load@page09%radio;on.png",
+      "size": 1105,
+      "sha256": "cd3459123742e6ef73364f9d396a7470cd3645381c608aec8ee336535378f235"
+    },
+    {
+      "path": "satsukoi-ko/overlay/load@page09%radio;over.png",
+      "size": 1478,
+      "sha256": "ee15c66cea0cb7a2fae5065ed3082177d7ccb746549b68d9edeac5c14cffea72"
+    },
+    {
+      "path": "satsukoi-ko/overlay/load@page10%radio;normal;p.png",
+      "size": 1292,
+      "sha256": "b65b93684f05b95aa7df923bf1b1e2e342d9e9ce5d64390502f00325b9f67ae1"
+    },
+    {
+      "path": "satsukoi-ko/overlay/load@page10%radio;on.png",
+      "size": 986,
+      "sha256": "9bcd24f4b7b822b83ee34d251914c30121a1a13703aeb856f11f7e5728a5157f"
+    },
+    {
+      "path": "satsukoi-ko/overlay/load@page10%radio;over.png",
+      "size": 1248,
+      "sha256": "1127458be2c7043348d5efa60df78c3148d530c2391ad0ea7e6fddd5b05418c7"
+    },
+    {
+      "path": "satsukoi-ko/overlay/load@uframe%layer.png",
+      "size": 26883,
+      "sha256": "cf83486f1d71ab53de18d1423fed3a29c61d1e06283804fa5ba870ff45349e78"
+    },
+    {
+      "path": "satsukoi-ko/overlay/mainwindow.tjs",
+      "size": 704974,
+      "sha256": "daced26c56e90f68f6885885265fb5eb83d644725ed097b96a3aad09a7b5f084"
+    },
+    {
+      "path": "satsukoi-ko/overlay/menus.tjs",
+      "size": 38504,
+      "sha256": "87340252decb7501241cd34a5d4e4dab9f3557552e78f358a5078b56d43a7d56"
+    },
+    {
+      "path": "satsukoi-ko/overlay/movieqsel.tjs",
+      "size": 11174,
+      "sha256": "009dec7fbd6791295c7e03771a35ef0bfe17d020fc68a7f5723a635d596ad8a8"
+    },
+    {
+      "path": "satsukoi-ko/overlay/myyesnodialog.tjs",
+      "size": 30514,
+      "sha256": "86976d0f0a25b5ca5730b191e193c474d51eb06bd874701f8643b7e35f6aa586"
+    },
+    {
+      "path": "satsukoi-ko/overlay/op_hd.wmv",
+      "size": 86911893,
+      "sha256": "ef0f59634ae52f1e0b0bf3937b0278a942774dc581a03f6d7e6f606cb75a8e91"
+    },
+    {
+      "path": "satsukoi-ko/overlay/op_sd.mpg",
+      "size": 203333632,
+      "sha256": "64d8405b57f496ebbf13f05dd340b1f9d59e58f3dd71ea69125dde6b1345937b"
+    },
+    {
+      "path": "satsukoi-ko/overlay/option.tjs",
+      "size": 25314,
+      "sha256": "bbc230c5ae609d948eb123b58a496408000ff1c683fa3de3ccfa0dcd516ab133"
+    },
+    {
+      "path": "satsukoi-ko/overlay/override.tjs",
+      "size": 149506,
+      "sha256": "96e761099f3ebfd6ad17260dea8e279188dd238b5ff3885decefd51cb223583e"
+    },
+    {
+      "path": "satsukoi-ko/overlay/qlpopup@base%base.png",
+      "size": 59369,
+      "sha256": "a104fb2dbde5727f019672046195f407071c08dcb6c978a69cbc46536f304e45"
+    },
+    {
+      "path": "satsukoi-ko/overlay/quickmenu.tjs",
+      "size": 40258,
+      "sha256": "44327931cfe866bc0d762937f49cfbd243d2f1c3ddeb1b193909ffd5da839b64"
+    },
+    {
+      "path": "satsukoi-ko/overlay/quickmenu@auto%toggle;off.png",
+      "size": 904,
+      "sha256": "2cc17f4a7cd36a7f9b147f1691e8e1c8cf514d02b4ba62a09ec03278c7bea107"
+    },
+    {
+      "path": "satsukoi-ko/overlay/quickmenu@auto%toggle;on.png",
+      "size": 975,
+      "sha256": "842cfc1182cea025fc952d83274b0fa9f071763e145347b64f7476087b26a48d"
+    },
+    {
+      "path": "satsukoi-ko/overlay/quickmenu@auto%toggle;over__off.png",
+      "size": 993,
+      "sha256": "71a732a71c28511d0e878427f807fa0c6421d7071d9b9eb5d3910e48c7bdc72b"
+    },
+    {
+      "path": "satsukoi-ko/overlay/quickmenu@auto%toggle;over__on.png",
+      "size": 1049,
+      "sha256": "4e23087ea8f2059b71e9d447eb38f8611af1797e772b2936c71aac65ca3bdd6c"
+    },
+    {
+      "path": "satsukoi-ko/overlay/quickmenu@backlog%button;normal.png",
+      "size": 531,
+      "sha256": "b228c60ef1128c9055f46871c9bf28e92fafd75e06a9c1a56e685ad6dc2f4e59"
+    },
+    {
+      "path": "satsukoi-ko/overlay/quickmenu@backlog%button;on.png",
+      "size": 530,
+      "sha256": "685d30dc44e9c23bae8fb4dd142512de3f186383da7682b04371562f70f5208a"
+    },
+    {
+      "path": "satsukoi-ko/overlay/quickmenu@backlog%button;over.png",
+      "size": 590,
+      "sha256": "3e4295249633ac6a31ff6031245f6bac0f5358ea1f6a3554c40020c5e0827f04"
+    },
+    {
+      "path": "satsukoi-ko/overlay/quickmenu@base%base.png",
+      "size": 54514,
+      "sha256": "3e421d2dc491f03a9c8890b5fdd6a9d043af66e4d850c3aad4bf96c1563e919b"
+    },
+    {
+      "path": "satsukoi-ko/overlay/quickmenu@config%button;normal.png",
+      "size": 403,
+      "sha256": "87a7543af53db59fbfa8c82335c1f626188ac95db2fa6eb5262287a2b2dfbaa0"
+    },
+    {
+      "path": "satsukoi-ko/overlay/quickmenu@config%button;on.png",
+      "size": 401,
+      "sha256": "187008bacbf8133da55031fc8461ea67c414dbc046f87ecd725497069531794d"
+    },
+    {
+      "path": "satsukoi-ko/overlay/quickmenu@config%button;over.png",
+      "size": 443,
+      "sha256": "de13d6c768e0d0a210c7245d89d9f826930ca80af72971a6ce42dd09cb77dea2"
+    },
+    {
+      "path": "satsukoi-ko/overlay/quickmenu@exit%button;normal.png",
+      "size": 429,
+      "sha256": "d6b105e697696236f7ddd6d2f6e6614fcf47c6f51bc475c9843e3fb823a55934"
+    },
+    {
+      "path": "satsukoi-ko/overlay/quickmenu@exit%button;on.png",
+      "size": 426,
+      "sha256": "c85a665009d03a38debb61fbac2a2e34633badc11ddbd5ed09be693a512d3f52"
+    },
+    {
+      "path": "satsukoi-ko/overlay/quickmenu@exit%button;over.png",
+      "size": 492,
+      "sha256": "fbd7c03b36253aa8c5405597cf122fcedc2a5d7fc1822692e7d62ea2c4714478"
+    },
+    {
+      "path": "satsukoi-ko/overlay/quickmenu@load%button;normal.png",
+      "size": 586,
+      "sha256": "ec794c663301694a6106763b393fc944179d1919580ab5919c165fd29edb7fd2"
+    },
+    {
+      "path": "satsukoi-ko/overlay/quickmenu@load%button;on.png",
+      "size": 581,
+      "sha256": "95399fcd8d7624be696677c26345b257c5bb01df8a9e938cd279ea0c4ca0431a"
+    },
+    {
+      "path": "satsukoi-ko/overlay/quickmenu@load%button;over.png",
+      "size": 682,
+      "sha256": "cf7a1979853b65a3757987a953fd1c84cb1dde515a7d2fdec828d60322bdb384"
+    },
+    {
+      "path": "satsukoi-ko/overlay/quickmenu@q__load%button;normal.png",
+      "size": 804,
+      "sha256": "8d001b0fcb2ff2bee35af0c64c7fd5acec8d9cf1b9e65a5de87aa0c562c8bf30"
+    },
+    {
+      "path": "satsukoi-ko/overlay/quickmenu@q__load%button;on.png",
+      "size": 801,
+      "sha256": "e45401c54e1bd94cb2d9d878cb59f14df27231e37416b9e36439809fb8a9b5a2"
+    },
+    {
+      "path": "satsukoi-ko/overlay/quickmenu@q__load%button;over.png",
+      "size": 931,
+      "sha256": "b981afe7f14e0c1f067b39cb65590c1f5e5a38b78980ea453d86f7864e365ca6"
+    },
+    {
+      "path": "satsukoi-ko/overlay/quickmenu@q__save%button;normal.png",
+      "size": 663,
+      "sha256": "510ccecedb8d149fc0ab2b07939b67c99c31dc9000b4ad8957c3a111d319c4ab"
+    },
+    {
+      "path": "satsukoi-ko/overlay/quickmenu@q__save%button;on.png",
+      "size": 662,
+      "sha256": "85bcc903d08ea017da46611d1a36c3fb8bffc14e5f5ab98f9e27a3af2f64eb6e"
+    },
+    {
+      "path": "satsukoi-ko/overlay/quickmenu@q__save%button;over.png",
+      "size": 769,
+      "sha256": "12ad973cca802acc26a04f5b67a026170ad9848f3f29eca6740a0b0ac794cb0a"
+    },
+    {
+      "path": "satsukoi-ko/overlay/quickmenu@save%button;normal.png",
+      "size": 428,
+      "sha256": "f7acfac9c9bc6f35631be3df38cd3a1741770d76cb99541f8638cf1be0d9b5aa"
+    },
+    {
+      "path": "satsukoi-ko/overlay/quickmenu@save%button;on.png",
+      "size": 427,
+      "sha256": "50f1a23105185e28d7232398950a17379c70aef7370eed85b9e971fc1516ff31"
+    },
+    {
+      "path": "satsukoi-ko/overlay/quickmenu@save%button;over.png",
+      "size": 482,
+      "sha256": "e690137bc805f2fdbe3a236fb3bb3f456c7f08b0bdc1c9f5a46e18efd9803976"
+    },
+    {
+      "path": "satsukoi-ko/overlay/quickmenu@skip%toggle;off.png",
+      "size": 1013,
+      "sha256": "feec727b9ec393220c7568a8042cdf99d0c1184ce5816f5ace4c9cf6aedb9936"
+    },
+    {
+      "path": "satsukoi-ko/overlay/quickmenu@skip%toggle;on.png",
+      "size": 1112,
+      "sha256": "78d6ab916b5441088de154ef91d9042d1260d5bb2f02e2f0c0e635072cdb1830"
+    },
+    {
+      "path": "satsukoi-ko/overlay/quickmenu@skip%toggle;over__off.png",
+      "size": 1116,
+      "sha256": "a582cbdf8cd0fc780105d6fb355f85bf279c8d663d055e8493234618b2b5faad"
+    },
+    {
+      "path": "satsukoi-ko/overlay/quickmenu@skip%toggle;over__on.png",
+      "size": 1193,
+      "sha256": "709803085626222efc5eb937aa0f0c917efb10c5ec6c11ef9bf2003f14b333e2"
+    },
+    {
+      "path": "satsukoi-ko/overlay/quickmenu@tab%toggle;off.png",
+      "size": 605,
+      "sha256": "12b0977e8d9db3ee8ada3cac5ff87ff8e39ce64a9e18d34fc973f68f934103ca"
+    },
+    {
+      "path": "satsukoi-ko/overlay/quickmenu@tab%toggle;on.png",
+      "size": 680,
+      "sha256": "2007a23b6a0728c9ab3425c238856cedbb82d8898378d8672df843409179e939"
+    },
+    {
+      "path": "satsukoi-ko/overlay/quickmenu@tab%toggle;over__off.png",
+      "size": 604,
+      "sha256": "5623e90c85b5155a47f029f36e6f8ae13052084df617a025a6957feb0914fa41"
+    },
+    {
+      "path": "satsukoi-ko/overlay/quickmenu@tab%toggle;over__on.png",
+      "size": 678,
+      "sha256": "ace54f609cc4a83672bde521a83e13efa0f630237169a473c11ade259ffbac6c"
+    },
+    {
+      "path": "satsukoi-ko/overlay/quickmenu@title%button;normal.png",
+      "size": 483,
+      "sha256": "3395e05e9b8bc35f6c7bccd3d910d85147e1eac3bcbc8298cc0f290e5c3f9f26"
+    },
+    {
+      "path": "satsukoi-ko/overlay/quickmenu@title%button;on.png",
+      "size": 484,
+      "sha256": "f0a9448c6dff0ce5ea96a78294d88ed57291f4d79ced29e12a3f0d18ae466daa"
+    },
+    {
+      "path": "satsukoi-ko/overlay/quickmenu@title%button;over.png",
+      "size": 542,
+      "sha256": "525c7e6ed855eb632ae04b1f113a50cd209c046a191c9a55b82067c51607a228"
+    },
+    {
+      "path": "satsukoi-ko/overlay/satsukoi_mode.tjs",
+      "size": 10634,
+      "sha256": "247486d74b9cc43873f9b9ca6d16582771e7f7ffc6ce39eeff738aa0787861c1"
+    },
+    {
+      "path": "satsukoi-ko/overlay/save@back%button;normal.png",
+      "size": 1479,
+      "sha256": "9cbd6f06b70c40fa0efe7177fdf8da656a367593526f2f23f88ce8bbca81957d"
+    },
+    {
+      "path": "satsukoi-ko/overlay/save@back%button;on.png",
+      "size": 1465,
+      "sha256": "3abbff4d0193ba4629064f42391e156c00fdc49375d94df8e36b05344b5497d8"
+    },
+    {
+      "path": "satsukoi-ko/overlay/save@back%button;over.png",
+      "size": 1494,
+      "sha256": "0e4c04097818d67c445d306ca1fc3059efce53461205f6a69b28379c3f86f545"
+    },
+    {
+      "path": "satsukoi-ko/overlay/save@bg%base.png",
+      "size": 612561,
+      "sha256": "6d4d224a3d28750ee586a71158453d2e7717776b81b156e12609e8f9a2004bb1"
+    },
+    {
+      "path": "satsukoi-ko/overlay/save@data0%button;normal.png",
+      "size": 4879,
+      "sha256": "11ca560843503538caa147d1a4ac6b990c57d5c3dd40999e92c88c611407e408"
+    },
+    {
+      "path": "satsukoi-ko/overlay/save@data__q%button;normal.png",
+      "size": 57907,
+      "sha256": "eacb670429d08d39db3d99681837c46f12ce08ad9a707397f7f3188fffbd1957"
+    },
+    {
+      "path": "satsukoi-ko/overlay/save@page01%radio;normal;p.png",
+      "size": 1286,
+      "sha256": "c185f2f3f2a8368a5760eb431b6a1bb89cf451705e932e961f4bbe74d539d275"
+    },
+    {
+      "path": "satsukoi-ko/overlay/save@page01%radio;on.png",
+      "size": 976,
+      "sha256": "e295e320d744db1bec6901fbe7869b88a8bf96886994a69a903f17db65764f5e"
+    },
+    {
+      "path": "satsukoi-ko/overlay/save@page01%radio;over.png",
+      "size": 1241,
+      "sha256": "8b0be375045369382f741e5067fdb5e03b9afaa78e05c1f70b8a1187781c26b1"
+    },
+    {
+      "path": "satsukoi-ko/overlay/save@page02%radio;normal;p.png",
+      "size": 1468,
+      "sha256": "26ebb04561226b36b815763e68dc2049ac00f42a47260eb14b579a0bc3ef4042"
+    },
+    {
+      "path": "satsukoi-ko/overlay/save@page02%radio;on.png",
+      "size": 1080,
+      "sha256": "205701e013247ce97e37a8592e73642c5b2fe776eac36cce6c393ea9badbbf15"
+    },
+    {
+      "path": "satsukoi-ko/overlay/save@page02%radio;over.png",
+      "size": 1414,
+      "sha256": "9ff5db09d5768a7575c3f4cd8cc70d59a19780e1b37211e7631e26ea5c0bafbb"
+    },
+    {
+      "path": "satsukoi-ko/overlay/save@page03%radio;normal;p.png",
+      "size": 1508,
+      "sha256": "e348571999a598a8a8a3f19e219ba1270d253d615e83ea654f6f3e37e072effc"
+    },
+    {
+      "path": "satsukoi-ko/overlay/save@page03%radio;on.png",
+      "size": 1072,
+      "sha256": "6068b7c4caba6f4fa8d3ee9ea205426623ba9544d0594429b7eff6c35d6f5a76"
+    },
+    {
+      "path": "satsukoi-ko/overlay/save@page03%radio;over.png",
+      "size": 1442,
+      "sha256": "976793304c3269cfbb54359a56fee498370fbf6b34fa4aadcfe513dd5cb60c08"
+    },
+    {
+      "path": "satsukoi-ko/overlay/save@page04%radio;normal;p.png",
+      "size": 1401,
+      "sha256": "bc7418112dba7715c67d7f7c1241a83f5bb2b9edf1d6d67be4971738da77d91c"
+    },
+    {
+      "path": "satsukoi-ko/overlay/save@page04%radio;on.png",
+      "size": 1047,
+      "sha256": "94bb5f04c3e01e7c91964f28eb17ce3088d094a468e8b39a10a37e0c5c793e48"
+    },
+    {
+      "path": "satsukoi-ko/overlay/save@page04%radio;over.png",
+      "size": 1357,
+      "sha256": "1765a817d37861f062c5f51e191c24c30d8ee8cac6a7127dfef4892cde687f5f"
+    },
+    {
+      "path": "satsukoi-ko/overlay/save@page05%radio;normal;p.png",
+      "size": 1491,
+      "sha256": "36979ccb0ea2f25ea2e436b93e5650bbfb90c5b553124f24953e8f28d9fa6d4d"
+    },
+    {
+      "path": "satsukoi-ko/overlay/save@page05%radio;on.png",
+      "size": 1075,
+      "sha256": "216defd6ef92a2a8a0364df3f95305fda6fed27d7aa137772d52dd1490885498"
+    },
+    {
+      "path": "satsukoi-ko/overlay/save@page05%radio;over.png",
+      "size": 1440,
+      "sha256": "4caa2dc5d451d2e184f1959d14862d5c6b35d1f13b927b2e19d5647f255fed2b"
+    },
+    {
+      "path": "satsukoi-ko/overlay/save@page06%radio;normal;p.png",
+      "size": 1514,
+      "sha256": "3365f0bbc7a439d345de489166df7cf4bcd7c53247c571f948d9d7d6a6a270c8"
+    },
+    {
+      "path": "satsukoi-ko/overlay/save@page06%radio;on.png",
+      "size": 1110,
+      "sha256": "71321fd72f51970048258e870ef18607f1a3ac0cc696c454b88969d0f56dcc72"
+    },
+    {
+      "path": "satsukoi-ko/overlay/save@page06%radio;over.png",
+      "size": 1459,
+      "sha256": "da2564b82583a375f7d3ee5beef453998a1c3f8959848dd388e8f58759cc381c"
+    },
+    {
+      "path": "satsukoi-ko/overlay/save@page07%radio;normal;p.png",
+      "size": 1445,
+      "sha256": "c49a339aa3272b58c89ad7f268ec19ef28486698fa4977d1b4333bea70d3b735"
+    },
+    {
+      "path": "satsukoi-ko/overlay/save@page07%radio;on.png",
+      "size": 1047,
+      "sha256": "1d2224b9e4fff37708f82279aa8fbc5d1cd1cd06f256db2fea2910ffa41aa7ce"
+    },
+    {
+      "path": "satsukoi-ko/overlay/save@page07%radio;over.png",
+      "size": 1387,
+      "sha256": "06a6458f4813903857af0013b3d7cdb14d1077d1f6c54a5a523fbf548e8ecd58"
+    },
+    {
+      "path": "satsukoi-ko/overlay/save@page08%radio;normal;p.png",
+      "size": 1512,
+      "sha256": "907e047d645daac7ab8a1694379151414e124f11a8ef6fd576bb9d4517338221"
+    },
+    {
+      "path": "satsukoi-ko/overlay/save@page08%radio;on.png",
+      "size": 1114,
+      "sha256": "9aa53c02a0a4a72ea9f2dacc65e8c4a77a618ed8166ac791c1eb97284a7a4acd"
+    },
+    {
+      "path": "satsukoi-ko/overlay/save@page08%radio;over.png",
+      "size": 1464,
+      "sha256": "5a79f9e41db837c4f34a86442cf3a4f09887781d7bc22c91c59b01017bf875a4"
+    },
+    {
+      "path": "satsukoi-ko/overlay/save@page09%radio;normal;p.png",
+      "size": 1531,
+      "sha256": "b5c6e6fdad95985ebc00aff80c811967e9ef6622038a4b4f49ff1cc54a608d67"
+    },
+    {
+      "path": "satsukoi-ko/overlay/save@page09%radio;on.png",
+      "size": 1105,
+      "sha256": "cd3459123742e6ef73364f9d396a7470cd3645381c608aec8ee336535378f235"
+    },
+    {
+      "path": "satsukoi-ko/overlay/save@page09%radio;over.png",
+      "size": 1478,
+      "sha256": "ee15c66cea0cb7a2fae5065ed3082177d7ccb746549b68d9edeac5c14cffea72"
+    },
+    {
+      "path": "satsukoi-ko/overlay/save@page10%radio;normal;p.png",
+      "size": 1292,
+      "sha256": "b65b93684f05b95aa7df923bf1b1e2e342d9e9ce5d64390502f00325b9f67ae1"
+    },
+    {
+      "path": "satsukoi-ko/overlay/save@page10%radio;on.png",
+      "size": 986,
+      "sha256": "9bcd24f4b7b822b83ee34d251914c30121a1a13703aeb856f11f7e5728a5157f"
+    },
+    {
+      "path": "satsukoi-ko/overlay/save@page10%radio;over.png",
+      "size": 1248,
+      "sha256": "1127458be2c7043348d5efa60df78c3148d530c2391ad0ea7e6fddd5b05418c7"
+    },
+    {
+      "path": "satsukoi-ko/overlay/save@uframe%layer.png",
+      "size": 25266,
+      "sha256": "9d1d43c59b9edf3253c486e72ca0241e1e9196999cc1964066aea16e07a8ed8c"
+    },
+    {
+      "path": "satsukoi-ko/overlay/saveload.tjs",
+      "size": 13724,
+      "sha256": "b52e295fa921a68d0824b87453e4e703fe2ffc574591ca5588358d4971a911b3"
+    },
+    {
+      "path": "satsukoi-ko/overlay/scenarioselect@1st%button;normal.png",
+      "size": 10720,
+      "sha256": "6c3e697d9d22fe70dd3b5435fd264e1a5fd4a476be840b282754f5ce748c9e68"
+    },
+    {
+      "path": "satsukoi-ko/overlay/scenarioselect@1st%button;on.png",
+      "size": 10366,
+      "sha256": "484b1b5d45d7ebfc7faad0337e07ea5e9639d37abac65be855921181dc3b0c40"
+    },
+    {
+      "path": "satsukoi-ko/overlay/scenarioselect@1st%button;over.png",
+      "size": 10441,
+      "sha256": "047e17fe297117d461e8cbde0a815a9f8b39fe97295104104cf539e346a64b14"
+    },
+    {
+      "path": "satsukoi-ko/overlay/scenarioselect@2nd%button;normal.png",
+      "size": 14030,
+      "sha256": "d99867fbeb38b40356913e48ee4706103e789a29abde21909dabf913a8dd54ce"
+    },
+    {
+      "path": "satsukoi-ko/overlay/scenarioselect@2nd%button;on.png",
+      "size": 13706,
+      "sha256": "c495f14c7c8e8337bc30a7e7568384e721d77e50206167bb3bbc6487fb323a4e"
+    },
+    {
+      "path": "satsukoi-ko/overlay/scenarioselect@2nd%button;over.png",
+      "size": 13744,
+      "sha256": "8cd7de646712eb55c176cc01a11dcc6d5bec22ade6ce5998ee65e6849734d0f9"
+    },
+    {
+      "path": "satsukoi-ko/overlay/scenarioselect@back%button;normal.png",
+      "size": 1479,
+      "sha256": "9cbd6f06b70c40fa0efe7177fdf8da656a367593526f2f23f88ce8bbca81957d"
+    },
+    {
+      "path": "satsukoi-ko/overlay/scenarioselect@back%button;on.png",
+      "size": 1465,
+      "sha256": "3abbff4d0193ba4629064f42391e156c00fdc49375d94df8e36b05344b5497d8"
+    },
+    {
+      "path": "satsukoi-ko/overlay/scenarioselect@back%button;over.png",
+      "size": 1494,
+      "sha256": "0e4c04097818d67c445d306ca1fc3059efce53461205f6a69b28379c3f86f545"
+    },
+    {
+      "path": "satsukoi-ko/overlay/scenarioselect@caption%layer;1st.png",
+      "size": 3100,
+      "sha256": "405be95db8547718f252c38a118534dbe872f7227fbbc8495cc3b27a7be56644"
+    },
+    {
+      "path": "satsukoi-ko/overlay/scenarioselect@caption%layer;2nd.png",
+      "size": 3172,
+      "sha256": "8b52dad456a5aa8c04ddcc598c32f3823d6456530ecafd78b279dcde05afaa76"
+    },
+    {
+      "path": "satsukoi-ko/overlay/scenarioselect@caption%layer;final.png",
+      "size": 3409,
+      "sha256": "7a5e1896df1a2ab1c1fe2d4ad15e5ec392f1dd79dbdb38bbae6ed260c774f5d3"
+    },
+    {
+      "path": "satsukoi-ko/overlay/scenarioselect@final%button;normal.png",
+      "size": 9730,
+      "sha256": "8024e1895e53b4d45a28a17255a02a5d8a471dfcb622959a8a9202e6d8b6c12c"
+    },
+    {
+      "path": "satsukoi-ko/overlay/scenarioselect@final%button;on.png",
+      "size": 9328,
+      "sha256": "f7c3dc5d546803826a838d1c91619a08120a6a7e88b0dc5ae89749cd7e427b06"
+    },
+    {
+      "path": "satsukoi-ko/overlay/scenarioselect@final%button;over.png",
+      "size": 9384,
+      "sha256": "329526acf336521ef120879a1ab3737dc092a29b1625427ffe1e02661e0ffb08"
+    },
+    {
+      "path": "satsukoi-ko/overlay/scenarioselect@uframe%layer.png",
+      "size": 28991,
+      "sha256": "102550d98d685dd449e6ab62944fc5c6ed7e639daabc50bd9fa0324a0b837026"
+    },
+    {
+      "path": "satsukoi-ko/overlay/scenemode.tjs",
+      "size": 12830,
+      "sha256": "e447da59a40579386fa5ac8f1c9108960508dca14d4de8077a5e4abb3708d579"
+    },
+    {
+      "path": "satsukoi-ko/overlay/sd01_01b.png",
+      "size": 31655,
+      "sha256": "ebeddd58414a63f55fe6a49bb55b4c43fbdde4a74f79ecedb17f7f58f6057ad0"
+    },
+    {
+      "path": "satsukoi-ko/overlay/sd01_02.png",
+      "size": 160672,
+      "sha256": "8bce4da068834591a412b416b8a85d37cae3549980af07f6f2b81e2781ba56aa"
+    },
+    {
+      "path": "satsukoi-ko/overlay/sd04_01.png",
+      "size": 197931,
+      "sha256": "2c626138f15826fbb446dc70c29ae507692a09b0cc5581b0c5557ec74494616c"
+    },
+    {
+      "path": "satsukoi-ko/overlay/sd04_01c.png",
+      "size": 40924,
+      "sha256": "8d73ea053c6e7539ee2fbb4e483bf1501eaf18ecb8c0d12d13e014df828de89b"
+    },
+    {
+      "path": "satsukoi-ko/overlay/sd04_02.png",
+      "size": 248628,
+      "sha256": "e152dd9fa8a85614dbc5e8672f51694ba12da0aebc1dbf4a6052956c3f44960b"
+    },
+    {
+      "path": "satsukoi-ko/overlay/sd04_02c.png",
+      "size": 77953,
+      "sha256": "2dc76b1cc9cf7cee97a38b9b48acde8218ce438087308fe741647c211be5c4d2"
+    },
+    {
+      "path": "satsukoi-ko/overlay/sd05_01.png",
+      "size": 325012,
+      "sha256": "c747a5830af7783029d61644d53740a311a5a59430cb648683756b2d2b72bc5a"
+    },
+    {
+      "path": "satsukoi-ko/overlay/sd05_01b.png",
+      "size": 78256,
+      "sha256": "b07b9615751c63d65b69410e852699b2536728daea6395beed4fa2b4778e8883"
+    },
+    {
+      "path": "satsukoi-ko/overlay/sd08_01.png",
+      "size": 260480,
+      "sha256": "437254776e05d8299b373f1b3f373310eb67f3539d51f41938a18d51b3e9762e"
+    },
+    {
+      "path": "satsukoi-ko/overlay/sd08_01b.png",
+      "size": 106166,
+      "sha256": "408c64387fbc8c0bf5240bbb064e9aa089ee16b4a32dba0e04de666956282f89"
+    },
+    {
+      "path": "satsukoi-ko/overlay/sd09_01.png",
+      "size": 227722,
+      "sha256": "6aabe5172ef6b317d9816a22f6242ac774bda54184ddcb43825f6f38e31337df"
+    },
+    {
+      "path": "satsukoi-ko/overlay/sd09_01b.png",
+      "size": 29249,
+      "sha256": "2e09a96ea5c28785b63f31810075baecde21f229d2fd7f74393ae39d9759dce6"
+    },
+    {
+      "path": "satsukoi-ko/overlay/soundmode.tjs",
+      "size": 22640,
+      "sha256": "ade740c6626c102e9097faa3c5813572872e5318af8a0beff48906acde1455a7"
+    },
+    {
+      "path": "satsukoi-ko/overlay/sqscr.tjs",
+      "size": 10004,
+      "sha256": "0c47cfe8d284774c118be37d906f51a65ae1da5ff6b0f0925582bcdea7b8427d"
+    },
+    {
+      "path": "satsukoi-ko/overlay/stayontop.tjs",
+      "size": 1360,
+      "sha256": "8d8a5cd18becff290cfb9e735fabaaa990b46183e6cc08d486bca497c55e7012"
+    },
+    {
+      "path": "satsukoi-ko/overlay/stopdeactive.tjs",
+      "size": 9122,
+      "sha256": "487db941aab2377c0b22d2f2eca49cc83cdea437317a579f180a8719275793e4"
+    },
+    {
+      "path": "satsukoi-ko/overlay/system.tjs",
+      "size": 115502,
+      "sha256": "a0d2f084ba02adee37b12101fbd74489b52a12d9d27c5b9b0774b544767ac799"
+    },
+    {
+      "path": "satsukoi-ko/overlay/thumcg_ev35.png",
+      "size": 57578,
+      "sha256": "e617d22d830d9e660913e765eee40fdef73e3e3a5a6b0891f376389ca36ebb79"
+    },
+    {
+      "path": "satsukoi-ko/overlay/thumcg_sd04.png",
+      "size": 41575,
+      "sha256": "a99600521b66254742bb071bbf49307e987c06aeac2dac1adee625a9c3c79d64"
+    },
+    {
+      "path": "satsukoi-ko/overlay/thumcg_sd05.png",
+      "size": 48657,
+      "sha256": "d4128768e1261bf0a67f703051499f8b46ed4b2a1ce5fd638156ae0c5b7ee9d7"
+    },
+    {
+      "path": "satsukoi-ko/overlay/thumcg_sd08.png",
+      "size": 48724,
+      "sha256": "b5b9345bb6f09c67307ac7304e62e6c18611146474f433179f10e678d1958d8c"
+    },
+    {
+      "path": "satsukoi-ko/overlay/thumcg_sd09.png",
+      "size": 47727,
+      "sha256": "fcc39e8e8975b98cc5bb48c95647dd12f617667317793651e1e45624e88de30d"
+    },
+    {
+      "path": "satsukoi-ko/overlay/thummovie_op.png",
+      "size": 71738,
+      "sha256": "af1140af09fa32856b3895f37e38c73ebaf83d36f97399e0bca34805f6d3f109"
+    },
+    {
+      "path": "satsukoi-ko/overlay/title@bgm%base;normal.png",
+      "size": 7879,
+      "sha256": "3a5e3d70d08423d727655309d544a63fc27d0f93f030ca7ad91dfe26b79f88c6"
+    },
+    {
+      "path": "satsukoi-ko/overlay/title@bgm%base;on.png",
+      "size": 6514,
+      "sha256": "dc3ff85dfe3c8334b9cf0ead9fe9671a8f963b649ddb35cb31e0d817ff647d3e"
+    },
+    {
+      "path": "satsukoi-ko/overlay/title@bgm%base;over.png",
+      "size": 7094,
+      "sha256": "70acfbe6922b1cf12fe3a69d447d5444302dd26d072a8516001900cbcd7c28ab"
+    },
+    {
+      "path": "satsukoi-ko/overlay/title@cg%button;normal.png",
+      "size": 7176,
+      "sha256": "ccf7b6a467134c81907aeb812cb5c5670e482dfac5c3682740cd46304245417c"
+    },
+    {
+      "path": "satsukoi-ko/overlay/title@cg%button;on.png",
+      "size": 6000,
+      "sha256": "32dac4418d9e2269e525991a9f3dcf7d53039de9398e26322c9eb3f34c834ac7"
+    },
+    {
+      "path": "satsukoi-ko/overlay/title@cg%button;over.png",
+      "size": 6545,
+      "sha256": "013221b8678bae6eb07912c4748948ed2df2d6f71f2758d829294f2c9826f11b"
+    },
+    {
+      "path": "satsukoi-ko/overlay/title@ch%button;normal.png",
+      "size": 9379,
+      "sha256": "2d94fb3a9091ed5169a4eb686d633d0c5b1113cf372846bfae850dd27bc8e71b"
+    },
+    {
+      "path": "satsukoi-ko/overlay/title@ch%button;on.png",
+      "size": 7644,
+      "sha256": "4ebdd49bc6ca2fb80a6f4d1d93ef5de41b6976c5a4e4569ab32c4d94402422ec"
+    },
+    {
+      "path": "satsukoi-ko/overlay/title@ch%button;over.png",
+      "size": 8405,
+      "sha256": "6472465eac81b270382c891545b860d1accb6910001af53dda61ce45c4df3654"
+    },
+    {
+      "path": "satsukoi-ko/overlay/title@config%button;normal.png",
+      "size": 7509,
+      "sha256": "0d07a9d386c55e78d8a747cda9e56bbf75042f9bf64375850dad2564c08ab2c7"
+    },
+    {
+      "path": "satsukoi-ko/overlay/title@config%button;on.png",
+      "size": 6259,
+      "sha256": "6b5ed548a2df762cee1267a6aa72247e57eb59b16b0ea264d5578bb20612c54f"
+    },
+    {
+      "path": "satsukoi-ko/overlay/title@config%button;over.png",
+      "size": 6824,
+      "sha256": "f523970194b1a740d971b3e7dee5b4766306c7060955325858a120c5fdfe3e01"
+    },
+    {
+      "path": "satsukoi-ko/overlay/title@continue%button;normal.png",
+      "size": 7056,
+      "sha256": "863eb2b956bd7ac86d14f871453483768c25ee76ca2832e342bffb37c8dda75d"
+    },
+    {
+      "path": "satsukoi-ko/overlay/title@continue%button;on.png",
+      "size": 5889,
+      "sha256": "865a803b6531db79315f66a8cbec5a3030a60dc9a06f336201614758097d1b61"
+    },
+    {
+      "path": "satsukoi-ko/overlay/title@continue%button;over.png",
+      "size": 6396,
+      "sha256": "9fdedf838558504f69c13d8a2e20995eb48d306453ead9ce4f4e2231391e4843"
+    },
+    {
+      "path": "satsukoi-ko/overlay/title@exit%button;normal.png",
+      "size": 6574,
+      "sha256": "7c1430389ead8359b62c6b1c536c113f363c9445e2a88664d953e28edf40c187"
+    },
+    {
+      "path": "satsukoi-ko/overlay/title@exit%button;on.png",
+      "size": 5531,
+      "sha256": "fc55e11389f6a80e0f42cd69cdf2388565f02709686b55679f90e998bb216ddd"
+    },
+    {
+      "path": "satsukoi-ko/overlay/title@exit%button;over.png",
+      "size": 6078,
+      "sha256": "4ca0b7e00448afea39bb80c2c573628b0ac94c0404273b910fc8e005f5aa858e"
+    },
+    {
+      "path": "satsukoi-ko/overlay/title@extra%button;disabled.png",
+      "size": 6100,
+      "sha256": "5fb7a3b1cc1cb9099834f8dba44858e5b1a7f987aab45d3d34f15b2232426387"
+    },
+    {
+      "path": "satsukoi-ko/overlay/title@extra%button;normal.png",
+      "size": 6344,
+      "sha256": "0d99b8613f80438152e0f87a5aac1d6762d1dabf00208d3f6733a6b8b2135856"
+    },
+    {
+      "path": "satsukoi-ko/overlay/title@extra%button;on.png",
+      "size": 5335,
+      "sha256": "e08082d97c953c464a468cc3b55244d5c57df95acd23bd9e4949e63722527799"
+    },
+    {
+      "path": "satsukoi-ko/overlay/title@extra%button;over.png",
+      "size": 5804,
+      "sha256": "e652f8158ec7e7449572d83a6fcf359071efc850d835f4e60cd59f8847e1d41d"
+    },
+    {
+      "path": "satsukoi-ko/overlay/title@load%button;normal.png",
+      "size": 6896,
+      "sha256": "50b1a736872232ebd707d2ef8955aa16bbc00f900be6adbf4166489085c62d9f"
+    },
+    {
+      "path": "satsukoi-ko/overlay/title@load%button;on.png",
+      "size": 5687,
+      "sha256": "0fec3a5db2261396747391180352613ae7247489da987da204b6e6299528b4b7"
+    },
+    {
+      "path": "satsukoi-ko/overlay/title@load%button;over.png",
+      "size": 6199,
+      "sha256": "fc30b978f7f03b654067fae62175820aba33711f51ec6f495aa99ab4e4cdfbd5"
+    },
+    {
+      "path": "satsukoi-ko/overlay/title@movie%button;normal.png",
+      "size": 8322,
+      "sha256": "d3448b9a15b43a79fd388b42aa10166b2f836c6320595a206134095332e867f0"
+    },
+    {
+      "path": "satsukoi-ko/overlay/title@movie%button;on.png",
+      "size": 6884,
+      "sha256": "b00a0b468f98256c270493f11e4e349320e4dde2c2bbe51fa32d98807eb51fcb"
+    },
+    {
+      "path": "satsukoi-ko/overlay/title@movie%button;over.png",
+      "size": 7454,
+      "sha256": "69b818c6f5e4348c5f27eb2c4ac233e99043384094523c833dcd58a3813227a4"
+    },
+    {
+      "path": "satsukoi-ko/overlay/title@return%button;normal.png",
+      "size": 6545,
+      "sha256": "00136d0a3a8ffcb4b0e296597cb2431f780f4bd2198205b4daa4332b5eee6e8a"
+    },
+    {
+      "path": "satsukoi-ko/overlay/title@return%button;on.png",
+      "size": 5493,
+      "sha256": "80f26c407ab99db775966b230aed625c3397a2e40dfa11918d419884401bdb9a"
+    },
+    {
+      "path": "satsukoi-ko/overlay/title@return%button;over.png",
+      "size": 5933,
+      "sha256": "4fd0b9732b0cb30677c836ceef314aaa5ae8619ae0af2c571dbcb5787beaa9de"
+    },
+    {
+      "path": "satsukoi-ko/overlay/title@scene%button;normal.png",
+      "size": 9112,
+      "sha256": "cc927fe7cfa3409ac715d3bb1954e5552ef63eb8203c7bbe6d084060f8aceaa8"
+    },
+    {
+      "path": "satsukoi-ko/overlay/title@scene%button;on.png",
+      "size": 7499,
+      "sha256": "a146cc9d041108309c6bb259fc05560c165bda470587b5be0b7bb212e40cadd7"
+    },
+    {
+      "path": "satsukoi-ko/overlay/title@scene%button;over.png",
+      "size": 8124,
+      "sha256": "63aeef8464387efe9150080fc0580cfd78263f8abf00de2ab8b41f361a9d212a"
+    },
+    {
+      "path": "satsukoi-ko/overlay/title@start%button;normal.png",
+      "size": 6489,
+      "sha256": "4baab64f151fe20649634bb7d8059e9510a2af5602144491a6b5b26302c2cff9"
+    },
+    {
+      "path": "satsukoi-ko/overlay/title@start%button;on.png",
+      "size": 5457,
+      "sha256": "84198a9ed1769cfaa2eadb967897ab27428233b2d042264ec44f4f9ac6d1e64a"
+    },
+    {
+      "path": "satsukoi-ko/overlay/title@start%button;over.png",
+      "size": 5787,
+      "sha256": "a200ad3a5651ebbfd116d5a5ce307e54c51fbd864fbfa2f37c4f7d5753a4dcf1"
+    },
+    {
+      "path": "satsukoi-ko/overlay/title@title__logo%layer.png",
+      "size": 50706,
+      "sha256": "b2c2476656b17e1b33c8796f95f43401e6abefff9bd09e2835fa224dc9dfe65c"
+    },
+    {
+      "path": "satsukoi-ko/overlay/title@trial%layer.png",
+      "size": 18714,
+      "sha256": "e948a0581ed34abdac1e3878c97998727074078e1a48325e7c2358e9c5f67c8a"
+    },
+    {
+      "path": "satsukoi-ko/overlay/title_all@bgm%base;normal.png",
+      "size": 7879,
+      "sha256": "3a5e3d70d08423d727655309d544a63fc27d0f93f030ca7ad91dfe26b79f88c6"
+    },
+    {
+      "path": "satsukoi-ko/overlay/title_all@bgm%base;on.png",
+      "size": 6514,
+      "sha256": "dc3ff85dfe3c8334b9cf0ead9fe9671a8f963b649ddb35cb31e0d817ff647d3e"
+    },
+    {
+      "path": "satsukoi-ko/overlay/title_all@bgm%base;over.png",
+      "size": 7094,
+      "sha256": "70acfbe6922b1cf12fe3a69d447d5444302dd26d072a8516001900cbcd7c28ab"
+    },
+    {
+      "path": "satsukoi-ko/overlay/title_all@cg%button;normal.png",
+      "size": 7176,
+      "sha256": "ccf7b6a467134c81907aeb812cb5c5670e482dfac5c3682740cd46304245417c"
+    },
+    {
+      "path": "satsukoi-ko/overlay/title_all@cg%button;on.png",
+      "size": 6000,
+      "sha256": "32dac4418d9e2269e525991a9f3dcf7d53039de9398e26322c9eb3f34c834ac7"
+    },
+    {
+      "path": "satsukoi-ko/overlay/title_all@cg%button;over.png",
+      "size": 6545,
+      "sha256": "013221b8678bae6eb07912c4748948ed2df2d6f71f2758d829294f2c9826f11b"
+    },
+    {
+      "path": "satsukoi-ko/overlay/title_all@ch%button;normal.png",
+      "size": 9379,
+      "sha256": "2d94fb3a9091ed5169a4eb686d633d0c5b1113cf372846bfae850dd27bc8e71b"
+    },
+    {
+      "path": "satsukoi-ko/overlay/title_all@ch%button;on.png",
+      "size": 7644,
+      "sha256": "4ebdd49bc6ca2fb80a6f4d1d93ef5de41b6976c5a4e4569ab32c4d94402422ec"
+    },
+    {
+      "path": "satsukoi-ko/overlay/title_all@ch%button;over.png",
+      "size": 8405,
+      "sha256": "6472465eac81b270382c891545b860d1accb6910001af53dda61ce45c4df3654"
+    },
+    {
+      "path": "satsukoi-ko/overlay/title_all@config%button;normal.png",
+      "size": 7509,
+      "sha256": "0d07a9d386c55e78d8a747cda9e56bbf75042f9bf64375850dad2564c08ab2c7"
+    },
+    {
+      "path": "satsukoi-ko/overlay/title_all@config%button;on.png",
+      "size": 6259,
+      "sha256": "6b5ed548a2df762cee1267a6aa72247e57eb59b16b0ea264d5578bb20612c54f"
+    },
+    {
+      "path": "satsukoi-ko/overlay/title_all@config%button;over.png",
+      "size": 6824,
+      "sha256": "f523970194b1a740d971b3e7dee5b4766306c7060955325858a120c5fdfe3e01"
+    },
+    {
+      "path": "satsukoi-ko/overlay/title_all@continue%button;normal.png",
+      "size": 7056,
+      "sha256": "863eb2b956bd7ac86d14f871453483768c25ee76ca2832e342bffb37c8dda75d"
+    },
+    {
+      "path": "satsukoi-ko/overlay/title_all@continue%button;on.png",
+      "size": 5889,
+      "sha256": "865a803b6531db79315f66a8cbec5a3030a60dc9a06f336201614758097d1b61"
+    },
+    {
+      "path": "satsukoi-ko/overlay/title_all@continue%button;over.png",
+      "size": 6396,
+      "sha256": "9fdedf838558504f69c13d8a2e20995eb48d306453ead9ce4f4e2231391e4843"
+    },
+    {
+      "path": "satsukoi-ko/overlay/title_all@exit%button;normal.png",
+      "size": 6574,
+      "sha256": "7c1430389ead8359b62c6b1c536c113f363c9445e2a88664d953e28edf40c187"
+    },
+    {
+      "path": "satsukoi-ko/overlay/title_all@exit%button;on.png",
+      "size": 5531,
+      "sha256": "fc55e11389f6a80e0f42cd69cdf2388565f02709686b55679f90e998bb216ddd"
+    },
+    {
+      "path": "satsukoi-ko/overlay/title_all@exit%button;over.png",
+      "size": 6078,
+      "sha256": "4ca0b7e00448afea39bb80c2c573628b0ac94c0404273b910fc8e005f5aa858e"
+    },
+    {
+      "path": "satsukoi-ko/overlay/title_all@extra%button;disabled.png",
+      "size": 6100,
+      "sha256": "5fb7a3b1cc1cb9099834f8dba44858e5b1a7f987aab45d3d34f15b2232426387"
+    },
+    {
+      "path": "satsukoi-ko/overlay/title_all@extra%button;normal.png",
+      "size": 6344,
+      "sha256": "0d99b8613f80438152e0f87a5aac1d6762d1dabf00208d3f6733a6b8b2135856"
+    },
+    {
+      "path": "satsukoi-ko/overlay/title_all@extra%button;on.png",
+      "size": 5335,
+      "sha256": "e08082d97c953c464a468cc3b55244d5c57df95acd23bd9e4949e63722527799"
+    },
+    {
+      "path": "satsukoi-ko/overlay/title_all@extra%button;over.png",
+      "size": 5804,
+      "sha256": "e652f8158ec7e7449572d83a6fcf359071efc850d835f4e60cd59f8847e1d41d"
+    },
+    {
+      "path": "satsukoi-ko/overlay/title_all@load%button;normal.png",
+      "size": 6896,
+      "sha256": "50b1a736872232ebd707d2ef8955aa16bbc00f900be6adbf4166489085c62d9f"
+    },
+    {
+      "path": "satsukoi-ko/overlay/title_all@load%button;on.png",
+      "size": 5687,
+      "sha256": "0fec3a5db2261396747391180352613ae7247489da987da204b6e6299528b4b7"
+    },
+    {
+      "path": "satsukoi-ko/overlay/title_all@load%button;over.png",
+      "size": 6199,
+      "sha256": "fc30b978f7f03b654067fae62175820aba33711f51ec6f495aa99ab4e4cdfbd5"
+    },
+    {
+      "path": "satsukoi-ko/overlay/title_all@movie%button;normal.png",
+      "size": 8322,
+      "sha256": "d3448b9a15b43a79fd388b42aa10166b2f836c6320595a206134095332e867f0"
+    },
+    {
+      "path": "satsukoi-ko/overlay/title_all@movie%button;on.png",
+      "size": 6884,
+      "sha256": "b00a0b468f98256c270493f11e4e349320e4dde2c2bbe51fa32d98807eb51fcb"
+    },
+    {
+      "path": "satsukoi-ko/overlay/title_all@movie%button;over.png",
+      "size": 7454,
+      "sha256": "69b818c6f5e4348c5f27eb2c4ac233e99043384094523c833dcd58a3813227a4"
+    },
+    {
+      "path": "satsukoi-ko/overlay/title_all@return%button;normal.png",
+      "size": 6545,
+      "sha256": "00136d0a3a8ffcb4b0e296597cb2431f780f4bd2198205b4daa4332b5eee6e8a"
+    },
+    {
+      "path": "satsukoi-ko/overlay/title_all@return%button;on.png",
+      "size": 5493,
+      "sha256": "80f26c407ab99db775966b230aed625c3397a2e40dfa11918d419884401bdb9a"
+    },
+    {
+      "path": "satsukoi-ko/overlay/title_all@return%button;over.png",
+      "size": 5933,
+      "sha256": "4fd0b9732b0cb30677c836ceef314aaa5ae8619ae0af2c571dbcb5787beaa9de"
+    },
+    {
+      "path": "satsukoi-ko/overlay/title_all@scene%button;normal.png",
+      "size": 9112,
+      "sha256": "cc927fe7cfa3409ac715d3bb1954e5552ef63eb8203c7bbe6d084060f8aceaa8"
+    },
+    {
+      "path": "satsukoi-ko/overlay/title_all@scene%button;on.png",
+      "size": 7499,
+      "sha256": "a146cc9d041108309c6bb259fc05560c165bda470587b5be0b7bb212e40cadd7"
+    },
+    {
+      "path": "satsukoi-ko/overlay/title_all@scene%button;over.png",
+      "size": 8124,
+      "sha256": "63aeef8464387efe9150080fc0580cfd78263f8abf00de2ab8b41f361a9d212a"
+    },
+    {
+      "path": "satsukoi-ko/overlay/title_all@start%button;normal.png",
+      "size": 6489,
+      "sha256": "4baab64f151fe20649634bb7d8059e9510a2af5602144491a6b5b26302c2cff9"
+    },
+    {
+      "path": "satsukoi-ko/overlay/title_all@start%button;on.png",
+      "size": 5457,
+      "sha256": "84198a9ed1769cfaa2eadb967897ab27428233b2d042264ec44f4f9ac6d1e64a"
+    },
+    {
+      "path": "satsukoi-ko/overlay/title_all@start%button;over.png",
+      "size": 5787,
+      "sha256": "a200ad3a5651ebbfd116d5a5ce307e54c51fbd864fbfa2f37c4f7d5753a4dcf1"
+    },
+    {
+      "path": "satsukoi-ko/overlay/title_all@title__logo%layer.png",
+      "size": 33059,
+      "sha256": "d9c7a1badc8a0e52d2a0e37390323d1f85dfcf0a66a8ff9440018b6df8fe90fb"
+    },
+    {
+      "path": "satsukoi-ko/overlay/title_all@trial%layer.png",
+      "size": 18714,
+      "sha256": "e948a0581ed34abdac1e3878c97998727074078e1a48325e7c2358e9c5f67c8a"
+    },
+    {
+      "path": "satsukoi-ko/overlay/trial_end.png",
+      "size": 1158336,
+      "sha256": "db969303a73cbb17afff58e3604a17242bc116fbc8035597b9aca9d4bfce965d"
+    },
+    {
+      "path": "satsukoi-ko/overlay/voiceboost.tjs",
+      "size": 3174,
+      "sha256": "0ca1032d573e8b49e3c3b765d637cdfed4a7d928235733a8e15298d50c2072d6"
+    },
+    {
+      "path": "satsukoi-ko/overlay/win32dialog.tjs",
+      "size": 56648,
+      "sha256": "3c23ea8c366cd887e6c4f69a49a2fb8a0562623c45b36208fa8d3e0b945536ef"
+    },
+    {
+      "path": "satsukoi-ko/overlay/yesnodialog.tjs",
+      "size": 8688,
+      "sha256": "3a1ae1407511c20b4197bbd8c8fcb3996424e9fd011726bb562f6755593e4238"
+    },
+    {
+      "path": "satsukoi-ko/runtime/LECommonLibrary.dll",
+      "size": 17920,
+      "sha256": "6edbb48b891e3ee830e7b487f352d90044474a757905ff49d3b2abfdb980c211"
+    },
+    {
+      "path": "satsukoi-ko/runtime/LEConfig.xml",
+      "size": 505,
+      "sha256": "d396991b738e567be935b15efa69229e82755c30d382e4cb8ea913880906d346"
+    },
+    {
+      "path": "satsukoi-ko/runtime/LEProc.exe",
+      "size": 29696,
+      "sha256": "2a81cb20b5b705d84416fd8b1cd9a819b1cafaeccc0c1e23c289884310ec0461"
+    },
+    {
+      "path": "satsukoi-ko/runtime/LEVersion.xml",
+      "size": 96,
+      "sha256": "18cf683e24f56b8d6624bdd580e8afd04095cb6afb45f413747775cce2d9fdec"
+    },
+    {
+      "path": "satsukoi-ko/runtime/LoaderDll.dll",
+      "size": 6144,
+      "sha256": "82fae0f44f4ca0c9c37907df74cef2415eeb5fae1cf8d4f36f34ffcaf7e3cc0c"
+    },
+    {
+      "path": "satsukoi-ko/runtime/LocaleEmulator.dll",
+      "size": 63488,
+      "sha256": "c79c175fdad174aa46a72197d148316299a56f950aaab1b84930d09ee1084a88"
+    },
+    {
+      "path": "satsukoi-ko/Start-Satsukoi.ps1",
+      "size": 4782,
+      "sha256": "4da4132131cd0792320fa1ec466c0b709ab7da24c18696a4a13f0e55026a3c3a"
+    },
+    {
+      "path": "satsukoi-ko/startup-ko.tjs",
+      "size": 4116,
+      "sha256": "cff12e795d5bfaaf659cfdf882928438afa3645cfd2de48ee3b14e92d58f796b"
+    },
+    {
+      "path": "satsukoi-ko/third-party/Locale-Emulator-COPYING",
+      "size": 35147,
+      "sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903"
+    },
+    {
+      "path": "satsukoi-ko/third-party/Locale-Emulator-COPYING.LESSER",
+      "size": 7651,
+      "sha256": "da7eabb7bafdf7d3ae5e9f223aa5bdc1eece45ac569dc21b3b037520b4464768"
+    },
+    {
+      "path": "satsukoi-ko/third-party/Locale-Emulator-Core-source.zip",
+      "size": 28723693,
+      "sha256": "0725fad96926568ed9be250f9f54ef3cb4295d805445609cf25a1415342692d8"
+    },
+    {
+      "path": "satsukoi-ko/third-party/Locale-Emulator-v2.5.0.1-source.zip",
+      "size": 169226,
+      "sha256": "411529ef52f4e5efc03e3a5b6750b3b372a2ac9917383cc39c8181b47b075acf"
+    },
+    {
+      "path": "satsukoi-ko/third-party/README.txt",
+      "size": 539,
+      "sha256": "2f982d052ac2eb6d8f328c950fcebeec26b9f3d53d30d1aa05061e68b3747aea"
+    },
+    {
+      "path": "사츠코이 한국어 실행.cmd",
+      "size": 167,
+      "sha256": "a4a44547ce19abcbe341496f50c535f6aa90310c05b196372c8dd24a461c65ad"
+    },
+    {
+      "path": "설치와 안내.md",
+      "size": 3950,
+      "sha256": "919a25a29f54c830c57c57a3710141a634ec5274ddfe33080647c96dc94aba96"
+    }
+  ],
+  "path_requirement": "Install in a path representable in Japanese CP932; ASCII with spaces verified. Korean installation paths are not supported."
+}
